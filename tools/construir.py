@@ -17,7 +17,8 @@ if os.path.isdir(ART):
         i=Image.open(ART+src).convert('RGB')
         if i.width<2000 and i.width>i.height: i=i.resize((i.width*2,i.height*2),Image.LANCZOS)
         i.save(f'assets/cenas/{n}.webp',quality=85)
-    i=Image.open('/mnt/user-data/uploads/992a6870-image.jpg').convert('RGB').resize((3072,2048),Image.LANCZOS); i.save('assets/mapas/leviata.webp',quality=88)
+    i=Image.open(ART+'base_sem_legenda.png').convert('RGB').resize((3072,2048),Image.LANCZOS); i.save('assets/mapas/leviata.webp',quality=88)
+    Image.open('/home/claude/Mapa_do_Leviata_numerado.jpg').convert('RGB').resize((1920,1280),Image.LANCZOS).save('assets/mapas/leviata-mestre.webp',quality=85)
     for n in ('odete','marola','ebbra','nivaldo','korbinn','hoona','aldo','izzek'):
         i=Image.open(ART+n+'.png'); i.save(f'assets/retratos/{n}.webp',quality=88)
         i=i.crop(i.getchannel('A').getbbox()); i.thumbnail((512,512),Image.LANCZOS); i.save(f'assets/tokens/{n}.webp',quality=88)
@@ -206,7 +207,7 @@ sl=lambda k:f'<p class="bsa-link">@UUID[Scene.{SC[k]["_id"]}]{{Abrir a cena: {SC
 al=lambda *ks:'<p class="bsa-link">'+' '.join(f'@UUID[Actor.{A[k]["_id"]}]{{{A[k]["name"]}}}' for k in ks)+'</p>'
 ml=lambda i:f'<p class="bsa-link">@UUID[Macro.{MA[i]["_id"]}]{{{MA[i]["name"]}}}</p>'
 fig=lambda f:f'<figure class="bsa-fig"><img src="{M}/{f}.webp"></figure>'
-TOP={'Visão geral':fig('cenas/capa').replace('bsa-fig','bsa-fig bsa-capa')+sl('capa'),'Porto Tramoia':fig('cenas/porto')+sl('porto')+al('odete'),'A viagem no Quase Novo':sl('conves')+al('marola'),'A ilha':fig('cenas/ilha')+sl('ilha'),'Ato 2: Barriga S.A.':fig('mapas/leviata')+sl('leviata')+ml(0)+ml(1),
+TOP={'Visão geral':fig('cenas/capa').replace('bsa-fig','bsa-fig bsa-capa')+sl('capa'),'Porto Tramoia':fig('cenas/porto')+sl('porto')+al('odete'),'A viagem no Quase Novo':sl('conves')+al('marola'),'A ilha':fig('cenas/ilha')+sl('ilha'),'Ato 2: Barriga S.A.':fig('mapas/leviata-mestre')+sl('leviata')+ml(0)+ml(1),
  'O Fôlego do Leviatã (novo)':ml(1),'1. A boca':fig('cenas/placa')+sl('placa')+al('nivaldo','marola'),'Encontro no corredor alagado: o tubarão':sl('corredor')+al('tubarao','craca'),'4. O lago gástrico':al('agourimo')+tl('magico','Rolar o item Mágico'),'5. Vila Bucho':fig('cenas/vila')+sl('vila')+al('ebbra','nivaldo','korbinn'),
  '6. As costelas':al('aldo'),'10. As gaiolas':al('gary','may','hoona'),'11. A geleia':al('mucilasco'),'12. O cofre':tl('tesouro','Rolar a Pilha Velha'),'Quando o ritmo cair':tl('ritmo'),'13. A sala do trono':fig('cenas/trono')+sl('trono')+sl('tronomapa')+al('izzek','shanda','capanga')+tl('maldicoes','Rolar uma Maldição')+tl('transmog','No que a vítima vira'),
  'Ataque':tl('critica','Rolar Falha Crítica')+tl('amais','Rolar Um A Mais'),'Pilha Velha do cofre':tl('tesouro'),'Itens Mágicos (1d6)':tl('magico'),'Traços Magníficos (1d6)':tl('tracos'),'Peixes da costa (1d6)':tl('peixes'),'Maldições (1d6)':tl('maldicoes'),
