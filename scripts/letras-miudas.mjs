@@ -1,4 +1,6 @@
 /* Letras Miúdas: revelar salas do Leviatã e controlar o Fôlego. */
+import { completarFichas } from './fichas.mjs'
+
 const ID = 'letras-miudas-eem'
 const SALAS = {
   2: 'O esôfago', 3: 'A despensa', 4: 'O lago gástrico', 5: 'Vila Bucho', 6: 'As costelas', 7: 'Os cristais do canto',
@@ -69,7 +71,7 @@ async function folego() {
 
 Hooks.once('init', () => {
   game.settings.register(ID, 'folego', { scope: 'world', config: false, type: Number, default: 6 })
-  game.modules.get(ID).api = { salas, folego, mudarFolego }
+  game.modules.get(ID).api = { salas, folego, mudarFolego, completarFichas }
 })
 
 // O Mestre enxerga através da névoa; os jogadores não.
@@ -88,4 +90,13 @@ Hooks.once('setup', () => {
     original.apply(this, args)
     if (Number.isNaN(this.system.skills?.mettle)) this.system.skills = { mettle: Number(this._source.system.skills?.mettle) || 0 }
   }
+})
+
+// Ao importar a aventura, completa os personagens prontos com o texto das regras.
+Hooks.on('importAdventure', async (aventura) => {
+  if (!aventura.pack?.startsWith(`${ID}.`) || !game.user.isGM) return
+  const prontos = game.actors.filter((a) => a.type === 'player' && a.items.some((i) => i.flags?.[ID]?.fonte))
+  if (!prontos.length) return
+  const faltam = await completarFichas(prontos)
+  if (faltam.length) ui.notifications.warn('Para completar as Habilidades dos personagens prontos, ative o módulo eem-patreon e importe a aventura de novo.', { permanent: true })
 })

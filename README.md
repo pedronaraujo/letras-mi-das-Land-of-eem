@@ -18,6 +18,12 @@ https://raw.githubusercontent.com/pedronaraujo/letras-mi-das-Land-of-eem/main/mo
 2. Em *Compêndios*, abra **Letras Miúdas (Aventura)** e importe.
 3. Comece pelo diário **Letras Miúdas — Guia do Mestre**.
 
+## Personagens prontos
+Dez fichas de nível 1, uma por Classe (6 do Livro Básico e Witch, Wizard, Unicorn e Tycoon). O texto das Habilidades não vai neste repositório: com o módulo *eem-patreon* ativo, ele é completado na importação.
+
+## Trilha
+Dez faixas em loop. As cenas já começam com a música certa, e a página **Trilha sonora** do guia diz quando tocar cada uma.
+
 ## No mapa do Leviatã
 - Os números são links para a página de cada sala. Só o Mestre vê.
 - No começo, os jogadores veem o Leviatã por fora. Macro **Leviatã: revelar salas**: marque as salas que eles já podem ver, e a pele se abre só ali.

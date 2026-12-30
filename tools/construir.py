@@ -61,10 +61,11 @@ for d in ('cenas','mapas'):
         i=Image.open(f'assets/{d}/{f}').convert('RGB'); i.thumbnail((360,360)); i.save(f'assets/thumbs/{d}-{f}',quality=80)
 # ---------------------------------------------------------------- pastas
 def folder(n,t,c,parent=None,so=0): return {"_id":gid('f',t,n),"name":n,"type":t,"folder":parent,"sorting":"m","sort":so,"color":c,"description":"","flags":{},"_stats":ST}
-FO={t:folder('Letras Miúdas',t,'#4a2a63') for t in('Actor','Scene','JournalEntry','RollTable','Macro')}
+FO={t:folder('Letras Miúdas',t,'#4a2a63') for t in('Actor','Scene','JournalEntry','RollTable','Macro','Playlist')}
 Fadv=folder('Adversários','Actor','#a9371d',FO['Actor']['_id'],2); Fnpc=folder('Elenco','Actor','#1d6b66',FO['Actor']['_id'],1)
+Fpj=folder('Personagens prontos','Actor','#c4622d',FO['Actor']['_id'],0)
 Famb=folder('Ambientação','Scene','#1d6b66',FO['Scene']['_id'],1); Fmap=folder('Mapas','Scene','#a9371d',FO['Scene']['_id'],2)
-FOLD=list(FO.values())+[Fadv,Fnpc,Famb,Fmap]
+FOLD=list(FO.values())+[Fpj,Fadv,Fnpc,Famb,Fmap]
 # ---------------------------------------------------------------- texto
 md=open('src/aventura.md',encoding='utf-8').read().split('\n',4)[4]
 md='\n'.join(l for l in md.split('\n') if 'Mapa do Leviatã com as salas numeradas' not in l)
@@ -222,6 +223,21 @@ scene(c,'3.2 Sala do trono (combate)',Fmap,'mapas/trono.webp','A sala do trono',
  tokens=[T(c,0,'izzek',1950,820,130,False),T(c,1,'shanda',1640,620,130,False)]+[T(c,2+i,'capanga',x,y,130,i>3) for i,(x,y) in enumerate(((1560,1000),(1400,560),(1400,1080),(1050,560),(1050,1080)))]+[T(c,8,'aldo',330,830,130)])
 # ---------------------------------------------------------------- macros
 MA=[{"_id":gid('m',k),"name":n,"type":"script","author":None,"img":ic,"scope":"global","command":f"const api = game.modules.get('{ID}')?.api\nif (api) api.{cmd}\nelse ui.notifications.warn('Ative o módulo Letras Miúdas neste mundo.')","folder":FO['Macro']['_id'],"sort":i*10,"ownership":{"default":0},"flags":{},"_stats":ST} for i,(k,n,ic,cmd) in enumerate((('salas','Leviatã: revelar salas','icons/svg/door-open-outline.svg','salas()'),('folego','Leviatã: Fôlego','icons/svg/heal.svg','folego()')))]
+# ---------------------------------------------------------------- personagens prontos
+import sys; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import personagens as PP
+for a_ in PP.montar(gid,ST,M,token,Fpj['_id'],None): A['pj-'+next(p['k'] for p in PP.PJ if p['nome']==a_['name'])]=a_
+# ---------------------------------------------------------------- trilha
+# (arquivo, título, quando tocar, cenas que já começam com ela)
+TRI=[('01-letras-miudas','Letras Miúdas','Tema da aventura: enquanto a mesa se ajeita e em Porto Tramoia',('capa','porto')),('02-quase-novo','Quase Novo','A travessia, com o vento a favor',('conves',)),('03-briga-a-bordo','Briga a Bordo','Combate no convés e o tubarão no corredor',()),
+('04-calmo-demais','Calmo Demais','A ilha, o mar parado e o corredor alagado',('ilha','corredor')),('05-hora-marcada','Hora Marcada','Depois da revelação: a exploração da barriga',('placa','leviata')),('06-vila-bucho','Vila Bucho','A vila, a oficina e a cozinha',('vila',)),('07-canto-do-grandao','Canto do Grandão','Momentos com o Leviatã: Ebbra cantando, a despedida e o epílogo',()),
+('08-reuniao-de-diretoria','Reunião de Diretoria','A conversa com Izzek na sala do trono',('trono',)),('09-hora-extra','Hora Extra','O combate na sala do trono',('tronomapa',)),('10-saida-de-emergencia','Saída de Emergência','A fuga pela cauda',())]
+PLID=gid('pl','trilha')
+PL={"_id":PLID,"name":"Letras Miúdas — Trilha","description":"Cada faixa toca em loop contínuo. Tocar uma faixa para a anterior.","sounds":[{"_id":gid('ps',f),"name":n,"description":q_,"path":f"{M}/trilha/{f}.ogg","channel":"music","playing":False,"pausedTime":None,"repeat":True,"volume":.5,"fade":1500,"sort":i*1000,"flags":{},"_stats":ST} for i,(f,n,q_,_) in enumerate(TRI)],
+ "channel":"music","mode":0,"playing":False,"fade":1500,"folder":FO['Playlist']['_id'],"sorting":"m","seed":None,"sort":0,"ownership":{"default":0},"flags":{},"_stats":ST}
+for f,_,_,cs in TRI:
+    for c_ in cs: SC[c_]['playlist']=PLID; SC[c_]['playlistSound']=gid('ps',f)
+MUS={n:f'@UUID[Playlist.{PLID}.PlaylistSound.{gid("ps",f)}]{{{n}}}' for f,n,_,_ in TRI}
 # ---------------------------------------------------------------- diário
 tl=lambda k,t='Rolar na tabela':f'<p class="bsa-link">@UUID[RollTable.{TB[k]["_id"]}]{{{t}}}</p>'
 sl=lambda k:f'<p class="bsa-link">@UUID[Scene.{SC[k]["_id"]}]{{Abrir a cena: {SC[k]["name"]}}}</p>'
@@ -250,14 +266,20 @@ for t,b in SEC:
         page(t,b,1); q_=''.join(f'<div class="bsa-card"><img src="{M}/retratos/{k}.webp"><div><h3>{NM[k]}</h3><p><strong>Traços:</strong> {inl(r[1])}.</p><p><strong>Quer:</strong> {inl(r[2])}.</p><p><em>{r[3]}</em></p><p>@UUID[Actor.{A[k]["_id"]}]{{Abrir a ficha}}</p></div></div>' for k,r in zip(KN,rows))
         rest=conv('**Como interpretar Izzek.**'+b.split('**Como interpretar Izzek.**')[1]); pages[-1]['text']['content']=f'<div class="letras-miudas"><div class="bsa-cards">{q_}</div>{rest}</div>'
     else: page(t,b,1)
+# páginas extras: personagens prontos e trilha
+GAN={'novelo':'Quer o final da história. Deixe que a mesa o ajude a narrar o epílogo: é o primeiro final que ele consegue contar.','tibia':'O crachá azul é da FCS. Se quiser usar, Odete ou Nivaldo reconhecem o modelo antigo: ela trabalhava lá. O cargo e o motivo ficam com você e com quem joga.','filomeno':'O Censo dos Últimos é o espelho do Leviatã, que passou a vida achando que era o único. Dê a ele a cena de dizer que não é.','salvia':'A sala do trono pode acabar em acordo. A bandeira branca foi feita para isso.','tonho':'Lica pode ser uma das 43 pessoas da Vila Bucho, na cozinha, ao lado de Ebbra. O pedido de desculpas cabe num almoço.','alfinete':'Passa por fechaduras, grades e cabos. As gaiolas (10) e o cofre (12) são o palco dela. A dívida com Odete some se a prova do sumiço aparecer.','esporadica':'O sonho das três noites é do Leviatã, que não dorme há três meses. Ela pode devolvê-lo.','guiche':'Metal + Story faz cabos e alavancas contarem quem os instalou. É um caminho novo para a verdade sobre Izzek.','vesper':'Pergunta pelos bichos engaiolados: a resposta está nas gaiolas (10). Conversa com Gary e May. A barriga conta como terreno alagado, se você quiser dar o bônus de pântano.','casimiro':'A remessa de pérolas pode estar no cofre (12) ou enfeitando a Vila Bucho. Ficar com elas ou deixá-las é a pergunta da sessão.'}
+def extra(t,h,lv=1):
+    pages.append({"_id":pid(t),"name":t,"type":"text","sort":(len(pages)+1)*100000,"title":{"show":True,"level":lv},"text":{"format":1,"content":f'<div class="letras-miudas">{h}</div>',"markdown":""},"image":{},"video":{"controls":True,"volume":.5},"src":None,"system":{},"ownership":{"default":-1},"category":None,"flags":{},"_stats":ST})
+extra('Personagens prontos','<p>Dez fichas de nível 1, uma por Classe, sem repetir Povo, Terra Natal nem história. Todas têm um motivo para aceitar o contrato e três vínculos com as outras. Vale o vínculo de quem estiver na mesa; os outros se ignoram.</p><p><strong>Antes de jogar:</strong> depois da escolha, dê a cada jogador a permissão de Dono na ficha. Esta página é só sua: ela diz onde cada história encosta na aventura.</p><div class="bsa-cards">'+''.join(f'<div class="bsa-card"><img src="{M}/retratos/pj-{p["k"]}.webp"><div><h3>{p["nome"]}</h3><p><strong>{A["pj-"+p["k"]]["system"]["class"]}, {A["pj-"+p["k"]]["system"]["folk"]}.</strong> {p["resumo"]}.</p><p><strong>Na aventura:</strong> {GAN[p["k"]]}</p><p>@UUID[Actor.{A["pj-"+p["k"]]["_id"]}]{{Abrir a ficha}}</p></div></div>' for p in PP.PJ)+'</div>')
+extra('Trilha sonora','<p>As faixas tocam em loop. As cenas marcadas já começam com a música certa ao serem ativadas. Clique no nome de uma faixa para tocar ou parar.</p><table><thead><tr><th>Faixa</th><th>Quando tocar</th><th>Começa sozinha em</th></tr></thead><tbody>'+''.join(f'<tr><td>{MUS[n]}</td><td>{q_}</td><td>{", ".join(SC[c_]["name"] for c_ in cs) or "Só quando você tocar"}</td></tr>' for f,n,q_,cs in TRI)+'</tbody></table>')
 assert not set(TOP)-used,set(TOP)-used
 ids={p['_id'] for p in pages}; assert len(ids)==len(pages)
 for n in SC['leviata']['notes']: assert n['pageId'] in ids,n['text']
 J={"_id":JID,"name":"Letras Miúdas — Guia do Mestre","folder":FO['JournalEntry']['_id'],"sort":0,"categories":[],"pages":pages,"ownership":{"default":0},"flags":{},"_stats":ST}
 aid=gid('adv','barriga')
 ADV={"_id":aid,"_key":f"!adventures!{aid}","name":"Letras Miúdas","img":f"{M}/cenas/capa.webp","caption":"Uma one-shot de Land of Eem para nível 1",
- "description":f"<p>Três navios segurados sumiram perto de Porto Tramoia. O seguro quer respostas. O mar está calmo demais.</p><p>Importa o Guia do Mestre completo, {len(SC)} cenas, {len(A)} fichas, {len(TB)} tabelas e 2 macros. Os adversários começam ocultos nos mapas.</p>",
- "actors":list(A.values()),"combats":[],"items":[],"journal":[J],"scenes":list(SC.values()),"tables":list(TB.values()),"macros":MA,"cards":[],"playlists":[],"folders":FOLD,"folder":None,"sort":0,"flags":{},"_stats":ST}
+ "description":f"<p>Três navios segurados sumiram perto de Porto Tramoia. O seguro quer respostas. O mar está calmo demais.</p><p>Importa o Guia do Mestre completo, {len(SC)} cenas, {len(A)} fichas, {len(TB)} tabelas, 2 macros e a trilha com {len(TRI)} faixas. Inclui 10 personagens prontos. Os adversários começam ocultos nos mapas.</p>",
+ "actors":list(A.values()),"combats":[],"items":[],"journal":[J],"scenes":list(SC.values()),"tables":list(TB.values()),"macros":MA,"cards":[],"playlists":[PL],"folders":FOLD,"folder":None,"sort":0,"flags":{},"_stats":ST}
 os.makedirs('src/pack',exist_ok=True); json.dump(ADV,open('src/pack/letras-miudas.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 s=json.dumps(ADV,ensure_ascii=False)
 for p in set(re.findall(r'modules/letras-miudas-eem/([^"\']+?\.webp)',s)): assert os.path.exists(p),p
