@@ -77,3 +77,15 @@ Hooks.on('refreshTile', (tile) => {
   if (!game.user.isGM || !tile.mesh || !tile.document.flags?.[ID]?.sala) return
   tile.mesh.alpha = tile.document.hidden ? 0.08 : 0.45
 })
+
+// O sistema 2.2.6 calcula o Brio de criaturas e bichos como NaN (lê a linha da classe em vez do número).
+// Só corrige quando o valor vem inválido; se o sistema for consertado, isto não faz nada.
+Hooks.once('setup', () => {
+  const classe = CONFIG.Actor.documentClass
+  const original = classe?.prototype?.prepareAdversaryData
+  if (!original) return
+  classe.prototype.prepareAdversaryData = function (...args) {
+    original.apply(this, args)
+    if (Number.isNaN(this.system.skills?.mettle)) this.system.skills = { mettle: Number(this._source.system.skills?.mettle) || 0 }
+  }
+})
