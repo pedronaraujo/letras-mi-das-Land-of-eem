@@ -17,7 +17,7 @@ if os.path.isdir(ART):
         i=Image.open(ART+src).convert('RGB')
         if i.width<2000 and i.width>i.height: i=i.resize((i.width*2,i.height*2),Image.LANCZOS)
         i.save(f'assets/cenas/{n}.webp',quality=85)
-    i=Image.open(ART+'base_sem_legenda.png').convert('RGB').resize((3072,2048),Image.LANCZOS); i.save('assets/mapas/leviata.webp',quality=88)
+    i=Image.open(ART+'base_limpa.png').convert('RGB').resize((3072,2048),Image.LANCZOS); i.save('assets/mapas/leviata.webp',quality=88)
     Image.open('/home/claude/Mapa_do_Leviata_numerado.jpg').convert('RGB').resize((1920,1280),Image.LANCZOS).save('assets/mapas/leviata-mestre.webp',quality=85)
     for n in ('odete','marola','ebbra','nivaldo','korbinn','hoona','aldo','izzek'):
         i=Image.open(ART+n+'.png'); i.save(f'assets/retratos/{n}.webp',quality=88)
