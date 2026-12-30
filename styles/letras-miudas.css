@@ -1,0 +1,35 @@
+@font-face { font-family: 'Londrina Solid'; font-weight: 400; src: url('../assets/fontes/londrina-solid-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Londrina Solid'; font-weight: 900; src: url('../assets/fontes/londrina-solid-latin-900-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Alegreya Sans BSA'; font-weight: 400; src: url('../assets/fontes/alegreya-sans-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Alegreya Sans BSA'; font-weight: 400; font-style: italic; src: url('../assets/fontes/alegreya-sans-latin-400-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Alegreya Sans BSA'; font-weight: 700; src: url('../assets/fontes/alegreya-sans-latin-700-normal.woff2') format('woff2'); }
+.letras-miudas { --rx: #4a2a63; --vm: #cf4a2c; --mar: #1d6b66; background: #fbf4e0; color: #2b2016; padding: 14px 18px; border-radius: 6px; font: 400 16px/1.45 'Alegreya Sans BSA', sans-serif; }
+.letras-miudas :is(p, li, td, em, strong) { color: inherit; }
+.letras-miudas :is(h1, h2, h3, h4) { font-family: 'Londrina Solid', sans-serif; font-weight: 400; border: 0; text-shadow: none; line-height: 1.1; margin: 16px 0 6px; }
+.letras-miudas h3 { color: var(--vm); font-size: 24px; }
+.letras-miudas h4 { color: #8a5a10; font-size: 20px; }
+.letras-miudas blockquote { margin: 10px 0; padding: 10px 14px; border: 0; border-radius: 8px; background: #dcebe2; color: #174844; font-style: italic; }
+.letras-miudas blockquote p { margin: 0; }
+.letras-miudas table { width: 100%; border-collapse: collapse; border: 0; background: none; margin: 8px 0 12px; }
+.letras-miudas thead { background: none; color: inherit; }
+.letras-miudas th { background: var(--rx); color: #fff; text-align: left; padding: 5px 8px; font-weight: 700; }
+.letras-miudas td { padding: 5px 8px; vertical-align: top; border: 0; }
+.letras-miudas tbody tr { background: none; }
+.letras-miudas tbody tr:nth-child(odd) td { background: #f1e2c4; }
+.letras-miudas .bsa-fig { margin: 0 0 12px; }
+.letras-miudas .bsa-fig img { width: 100%; border: 0; border-radius: 8px; display: block; }
+.letras-miudas .bsa-capa img { width: 260px; max-width: 60%; margin: 0 auto; }
+.letras-miudas .bsa-link { margin: 0 0 8px; }
+.letras-miudas a.content-link { background: #fff; color: var(--rx); border: 1px solid var(--rx); border-radius: 4px; padding: 1px 6px; }
+.letras-miudas a.content-link i { color: var(--mar); }
+.letras-miudas .bsa-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.letras-miudas .bsa-card { display: grid; grid-template-columns: 96px 1fr; gap: 10px; align-items: start; }
+.letras-miudas .bsa-card img { width: 96px; height: 130px; object-fit: contain; border: 0; }
+.letras-miudas .bsa-card h3 { margin-top: 0; font-size: 21px; }
+.letras-miudas .bsa-card p { margin: 0 0 4px; }
+.bsa-salas { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 14px; }
+.bsa-sala { display: flex; align-items: center; gap: 6px; }
+.bsa-folego .pontos { display: flex; gap: 6px; margin-bottom: 6px; }
+.bsa-folego .pontos span { width: 20px; height: 20px; border-radius: 50%; border: 2px solid #4a2a63; background: transparent; }
+.bsa-folego .pontos span.cheio { background: #cf4a2c; }
+.bsa-folego p { margin: 0; font-style: italic; }

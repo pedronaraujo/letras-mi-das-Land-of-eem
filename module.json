@@ -1,0 +1,58 @@
+{
+  "id": "letras-miudas-eem",
+  "title": "Land of Eem — Letras Miúdas",
+  "description": "One-shot de Land of Eem para personagens de nível 1. Três navios sumiram perto de Porto Tramoia, e o mar está calmo demais. Traz o Guia do Mestre em texto, cenas, mapas de combate, fichas, tabelas e um mapa cujas salas o Mestre revela aos poucos.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Pedro Tostes",
+      "url": "https://github.com/pedronaraujo"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "land-of-eem-rpg",
+        "type": "system",
+        "compatibility": {
+          "minimum": "2.2.0"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "eem-bestiario-ptbr",
+        "type": "module",
+        "reason": "Arte e tokens dos adversários do Bestiário."
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/letras-miudas.mjs"
+  ],
+  "styles": [
+    "styles/letras-miudas.css"
+  ],
+  "packs": [
+    {
+      "name": "letras-miudas",
+      "label": "Letras Miúdas (Aventura)",
+      "path": "packs/letras-miudas",
+      "type": "Adventure",
+      "system": "land-of-eem-rpg",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "banner": "modules/letras-miudas-eem/assets/thumbs/banner.webp"
+    }
+  ],
+  "languages": [],
+  "url": "https://github.com/pedronaraujo/letras-mi-das-Land-of-eem",
+  "manifest": "https://raw.githubusercontent.com/pedronaraujo/letras-mi-das-Land-of-eem/main/module.json",
+  "download": "https://github.com/pedronaraujo/letras-mi-das-Land-of-eem/archive/refs/heads/main.zip"
+}
