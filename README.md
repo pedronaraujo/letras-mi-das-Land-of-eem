@@ -20,7 +20,7 @@ https://raw.githubusercontent.com/pedronaraujo/letras-mi-das-Land-of-eem/main/mo
 
 ## No mapa do Leviatã
 - Os números são links para a página de cada sala. Só o Mestre vê.
-- Macro **Leviatã: revelar salas**: marque o que os jogadores já podem ver.
+- No começo, os jogadores veem o Leviatã por fora. Macro **Leviatã: revelar salas**: marque as salas que eles já podem ver, e a pele se abre só ali.
 - Macro **Leviatã: Fôlego**: muda o Fôlego e mostra no chat o que o grupo percebe.
 
 ## Refazer o compêndio

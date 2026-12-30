@@ -21,9 +21,6 @@ if os.path.isdir(ART):
     for n in ('odete','marola','ebbra','nivaldo','korbinn','hoona','aldo','izzek'):
         i=Image.open(ART+n+'.png'); i.save(f'assets/retratos/{n}.webp',quality=88)
         i=i.crop(i.getchannel('A').getbbox()); i.thumbnail((512,512),Image.LANCZOS); i.save(f'assets/tokens/{n}.webp',quality=88)
-for d in ('cenas','mapas'):
-    for f in os.listdir('assets/'+d):
-        i=Image.open(f'assets/{d}/{f}').convert('RGB'); i.thumbnail((360,360)); i.save(f'assets/thumbs/{d}-{f}',quality=80)
 FT='/home/claude/pdf/londrina.ttf'
 K=3072/2353
 ROOMS={ # sala: (título, pino, polígono) em coordenadas de 2353 px
@@ -42,19 +39,25 @@ ROOMS={ # sala: (título, pino, polígono) em coordenadas de 2353 px
 13:('A sala do trono',(1078,734),[(1036,688),(1425,688),(1425,932),(1036,932)]),
 14:('A saída',(2181,765),[(2190,665),(2262,800),(2255,1000),(2090,985),(2110,740)])}
 TILES={}
-rnd=random.Random(7)
-for n,(t,p,poly) in ROOMS.items():
-    if poly:
-        P=[(x*K,y*K) for x,y in poly]; pad=26
-        x0=int(min(x for x,_ in P)-pad); y0=int(min(y for _,y in P)-pad); w=int(max(x for x,_ in P)+pad)-x0; h=int(max(y for _,y in P)+pad)-y0
-        m=Image.new('L',(w,h),0); ImageDraw.Draw(m).polygon([(x-x0,y-y0) for x,y in P],fill=255)
-        m=m.filter(ImageFilter.GaussianBlur(16)).point(lambda v:0 if v<90 else 255).filter(ImageFilter.GaussianBlur(3))
-        g=Image.effect_noise((w//6+1,h//6+1),70).resize((w,h),Image.BICUBIC).filter(ImageFilter.GaussianBlur(9))
-        base=Image.merge('RGB',[g.point(lambda v,a=a,b=b:int(a+(v-128)*b)) for a,b in((44,.35),(20,.2),(54,.4))])
-        d=ImageDraw.Draw(base); ft=ImageFont.truetype(FT,120); d.text((w/2,h/2),'?',font=ft,fill=(126,84,140),anchor='mm')
-        base.putalpha(m); base.save(f'assets/nevoa/sala-{n:02d}.webp',quality=82); TILES[n]=(x0,y0,w,h)
+# a névoa é o próprio Leviatã visto por fora, recortado em um pedaço por sala
+import numpy as np, cv2
+fora=Image.open(ART+'leviata_fora.png').convert('RGB'); fora.save('assets/mapas/leviata-por-fora.webp',quality=90)
+Wm,Hm=fora.size; cob=[n for n,r in ROOMS.items() if r[2]]; ruido=np.random.default_rng(7).normal(0,1,(Hm//32+2,Wm//32+2)).astype(np.float32); ruido=cv2.resize(ruido,(Wm,Hm),interpolation=cv2.INTER_CUBIC)*16
+dist=[]
+for n in cob:
+    m=np.full((Hm,Wm),255,np.uint8); cv2.fillPoly(m,[np.int32(np.array(ROOMS[n][2])*K)],0); dist.append(cv2.distanceTransform(m,cv2.DIST_L2,5)+ruido*(1 if n%2 else -1)*(m>0))
+dono=np.argmin(np.stack(dist),0); del dist
+dentro=np.abs(np.asarray(fora).astype(int)-np.asarray(Image.open('assets/mapas/leviata.webp').convert('RGB')).astype(int)).max(2).astype(np.uint8)
+dentro=cv2.morphologyEx((cv2.GaussianBlur(dentro,(0,0),3)>9).astype(np.uint8),cv2.MORPH_CLOSE,np.ones((41,41),np.uint8)); k_,lab,st_,_=cv2.connectedComponentsWithStats(dentro); dentro=np.isin(lab,[i for i in range(1,k_) if st_[i,4]>3000])
+for j,n in enumerate(cob):
+    r=((dono==j)&dentro).astype(np.uint8); d_=cv2.distanceTransform(1-r,cv2.DIST_L2,5); al_=np.clip(1-(d_-4)/22,0,1); ys,xs=np.where(al_>0); x0,x1,y0,y1=int(xs.min()),int(xs.max())+1,int(ys.min()),int(ys.max())+1
+    t_=fora.crop((x0,y0,x1,y1)); t_.putalpha(Image.fromarray((al_[y0:y1,x0:x1]*255).astype(np.uint8))); t_.save(f'assets/nevoa/sala-{n:02d}.webp',quality=90,exact=True); TILES[n]=(x0,y0,x1-x0,y1-y0)
+for n in ROOMS:
     s=128; i=Image.new('RGBA',(s,s),(0,0,0,0)); d=ImageDraw.Draw(i); d.ellipse((5,5,s-6,s-6),fill='#f6e3b4',outline='#2a1a1a',width=9)
     d.text((s/2,s/2+2),str(n),font=ImageFont.truetype(FT,74),fill='#2a1a1a',anchor='mm'); i.save(f'assets/nevoa/pino-{n:02d}.webp')
+for d in ('cenas','mapas'):
+    for f in os.listdir('assets/'+d):
+        i=Image.open(f'assets/{d}/{f}').convert('RGB'); i.thumbnail((360,360)); i.save(f'assets/thumbs/{d}-{f}',quality=80)
 # ---------------------------------------------------------------- pastas
 def folder(n,t,c,parent=None,so=0): return {"_id":gid('f',t,n),"name":n,"type":t,"folder":parent,"sorting":"m","sort":so,"color":c,"description":"","flags":{},"_stats":ST}
 FO={t:folder('Letras Miúdas',t,'#4a2a63') for t in('Actor','Scene','JournalEntry','RollTable','Macro')}
@@ -182,6 +185,7 @@ scene(c,'2.0 Mapa do Leviatã',Fmap,'mapas/leviata.webp','Onde estamos?',grid=80
  notes=[{"_id":gid('n',n),"author":None,"entryId":JID,"pageId":pid(f'{n}. {t}' if n!=14 else '14. A saída nada elegante'),"x":round(p[0]*K),"y":round(p[1]*K),"elevation":0,"levels":[],"sort":0,"locked":True,"texture":{"src":f"{M}/nevoa/pino-{n:02d}.webp","anchorX":.5,"anchorY":.5,"fit":"contain","scaleX":1,"scaleY":1,"tint":"#ffffff","alphaThreshold":0},"iconSize":76,"text":f"{n}. {t}","fontFamily":"","fontSize":40,"textAnchor":1,"textColor":"#ffffff","global":True,"flags":{}} for n,(t,p,_) in ROOMS.items()],
  tokens=[T(c,0,'nivaldo',*q(420,880),80),T(c,1,'ebbra',*q(790,800),80),T(c,2,'korbinn',*q(850,810),80),T(c,3,'aldo',*q(463,550),80),T(c,4,'gary',*q(1595,1010),80),T(c,5,'may',*q(1665,1010),80),T(c,6,'hoona',*q(1710,920),80),T(c,7,'izzek',*q(1238,830),80),T(c,8,'marola',*q(190,930),80)]
   +[T(c,10+i,'agourimo',*q(x,1000),80) for i,x in enumerate((700,770,840,910))]+[T(c,14+i,'mucilasco',*q(x,1200),80) for i,x in enumerate((1150,1275,1330))])
+SC['leviata']['thumb']=f'{M}/thumbs/mapas-leviata-por-fora.webp'
 c='corredor'
 up=[(0,235),(60,240),(110,205),(200,175),(290,195),(370,215),(420,260),(500,300),(570,265),(640,210),(700,165),(790,115),(880,135),(980,115),(1060,170),(1110,220),(1248,240)]
 lo=[(0,600),(70,610),(140,665),(230,690),(330,712),(430,715),(520,680),(600,635),(670,625),(715,670),(750,760),(790,832)]
