@@ -2066,7 +2066,7 @@
       "slots": 3,
       "usage": "",
       "traitType": "tool",
-      "worn": false,
+      "worn": true,
       "cost": "Gold"
      },
      "_stats": {
@@ -2457,7 +2457,7 @@
     "pronouns": "ela/dela",
     "size": "medium",
     "class": "Masmorreiro",
-    "folk": "Esqueletos",
+    "folk": "Esqueleto",
     "homeland": "As Subterras",
     "level": 1,
     "xp": 0,
@@ -2824,7 +2824,7 @@
       "slots": 3,
       "usage": "",
       "traitType": "bladed",
-      "worn": false,
+      "worn": true,
       "cost": "Copper x2"
      },
      "_stats": {
@@ -3182,7 +3182,7 @@
     "pronouns": "ele/dele",
     "size": "small",
     "class": "Gnomo",
-    "folk": "Gnomos",
+    "folk": "Gnomo",
     "homeland": "O Tilin-Vale",
     "level": 1,
     "xp": 0,
@@ -3549,7 +3549,7 @@
       "slots": 1,
       "usage": "",
       "traitType": "ranged",
-      "worn": false,
+      "worn": true,
       "cost": "Copper"
      },
      "_stats": {
@@ -3907,7 +3907,7 @@
     "pronouns": "ela/dela",
     "size": "small",
     "class": "Cavaleiro Errante",
-    "folk": "Torugas",
+    "folk": "Toruga",
     "homeland": "As Colinas Pingantes",
     "level": 1,
     "xp": 0,
@@ -4274,7 +4274,7 @@
       "slots": 3,
       "usage": "",
       "traitType": "polearm",
-      "worn": false,
+      "worn": true,
       "cost": "Silver"
      },
      "_stats": {
@@ -4665,7 +4665,7 @@
     "pronouns": "ele/dele",
     "size": "big",
     "class": "Parça Leal",
-    "folk": "Pantalões",
+    "folk": "Pantalão",
     "homeland": "Já Foiresta",
     "level": 1,
     "xp": 0,
@@ -5032,7 +5032,7 @@
       "slots": 3,
       "usage": "",
       "traitType": "blunt",
-      "worn": false,
+      "worn": true,
       "cost": "Silver"
      },
      "_stats": {
@@ -5759,7 +5759,7 @@
       "slots": 1,
       "usage": "",
       "traitType": "bladed",
-      "worn": false,
+      "worn": true,
       "cost": "Silver"
      },
      "_stats": {
@@ -6117,7 +6117,7 @@
     "pronouns": "ela/dela",
     "size": "small",
     "class": "Witch",
-    "folk": "Gogomelos",
+    "folk": "Gogomelo",
     "homeland": "O Lamaçal",
     "level": 1,
     "xp": 0,
@@ -7680,7 +7680,7 @@
     "pronouns": "ela/dela",
     "size": "big",
     "class": "Unicorn",
-    "folk": "Unicorns",
+    "folk": "Unicorn",
     "homeland": "Thalatos",
     "level": 1,
     "xp": 4,
@@ -8580,7 +8580,7 @@
       "slots": 1,
       "usage": "",
       "traitType": "bladed",
-      "worn": false,
+      "worn": true,
       "cost": "Silver"
      },
      "_stats": {
@@ -10963,7 +10963,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<div class=\"letras-miudas\"><p>Dez fichas de nível 1, uma por Classe, sem repetir Povo, Terra Natal nem história. Todas têm um motivo para aceitar o contrato e três vínculos com as outras. Vale o vínculo de quem estiver na mesa; os outros se ignoram.</p><p><strong>Antes de jogar:</strong> depois da escolha, dê a cada jogador a permissão de Dono na ficha. Esta página é só sua: ela diz onde cada história encosta na aventura.</p><div class=\"bsa-cards\"><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-novelo.webp\"><div><h3>Seu Novelo Sem-Fim</h3><p><strong>Bardo, Spithra.</strong> O contador de histórias que nunca chegou a um final.</p><p><strong>Na aventura:</strong> Quer o final da história. Deixe que a mesa o ajude a narrar o epílogo: é o primeiro final que ele consegue contar.</p><p>@UUID[Actor.w6ABRJAOXh8FColp]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-tibia.webp\"><div><h3>Tíbia</h3><p><strong>Masmorreiro, Esqueletos.</strong> A exploradora que já morreu numa masmorra e voltou ao trabalho na segunda-feira.</p><p><strong>Na aventura:</strong> O crachá azul é da FCS. Se quiser usar, Odete ou Nivaldo reconhecem o modelo antigo: ela trabalhava lá. O cargo e o motivo ficam com você e com quem joga.</p><p>@UUID[Actor.BbxPqyCBQSlhbL2A]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-filomeno.webp\"><div><h3>T. Filomeno Trevo</h3><p><strong>Gnomo, Gnomos.</strong> O gnomo que apresenta bichos solitários uns aos outros.</p><p><strong>Na aventura:</strong> O Censo dos Últimos é o espelho do Leviatã, que passou a vida achando que era o único. Dê a ele a cena de dizer que não é.</p><p>@UUID[Actor.oNrlONmYKKHH8fSB]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-salvia.webp\"><div><h3>Dama Sálvia Casca-Grossa</h3><p><strong>Cavaleiro Errante, Torugas.</strong> A cavaleira que carrega uma bandeira branca para a batalha.</p><p><strong>Na aventura:</strong> A sala do trono pode acabar em acordo. A bandeira branca foi feita para isso.</p><p>@UUID[Actor.j4yMdgf7flD0k00L]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-tonho.webp\"><div><h3>Tonho Concha</h3><p><strong>Parça Leal, Pantalões.</strong> O cozinheiro gigante que lê contrato em voz alta.</p><p><strong>Na aventura:</strong> Lica pode ser uma das 43 pessoas da Vila Bucho, na cozinha, ao lado de Ebbra. O pedido de desculpas cabe num almoço.</p><p>@UUID[Actor.1HsvoNfDETqBz0LP]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-alfinete.webp\"><div><h3>Alfinete</h3><p><strong>Malandro, Faerie.</strong> A arrombadora que entra pelo buraco da fechadura.</p><p><strong>Na aventura:</strong> Passa por fechaduras, grades e cabos. As gaiolas (10) e o cofre (12) são o palco dela. A dívida com Odete some se a prova do sumiço aparecer.</p><p>@UUID[Actor.KxmfxiSuR9YVc4k6]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-esporadica.webp\"><div><h3>Esporádica</h3><p><strong>Witch, Gogomelos.</strong> A bruxinha-cogumelo que leva tudo ao pé da letra.</p><p><strong>Na aventura:</strong> O sonho das três noites é do Leviatã, que não dorme há três meses. Ela pode devolvê-lo.</p><p>@UUID[Actor.4OmfeNG6BK4u4C2C]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-guiche.webp\"><div><h3>Guichê Nove</h3><p><strong>Wizard, Sputter-Person.</strong> O caixa de banco automático que engoliu uma moeda mágica.</p><p><strong>Na aventura:</strong> Metal + Story faz cabos e alavancas contarem quem os instalou. É um caminho novo para a verdade sobre Izzek.</p><p>@UUID[Actor.0IRVYKXzftU8HYpl]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-vesper.webp\"><div><h3>Vésper Crina-de-Breu</h3><p><strong>Unicorn, Unicorns.</strong> A unicórnio veterana que está cansada de ser chamada de fofa.</p><p><strong>Na aventura:</strong> Pergunta pelos bichos engaiolados: a resposta está nas gaiolas (10). Conversa com Gary e May. A barriga conta como terreno alagado, se você quiser dar o bônus de pântano.</p><p>@UUID[Actor.2mfNBtGBOia7BDyu]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-casimiro.webp\"><div><h3>Casimiro Pinça-d’Ouro</h3><p><strong>Tycoon, Krabrak.</strong> O ex-rei das pérolas, falido de tudo menos da pose.</p><p><strong>Na aventura:</strong> A remessa de pérolas pode estar no cofre (12) ou enfeitando a Vila Bucho. Ficar com elas ou deixá-las é a pergunta da sessão.</p><p>@UUID[Actor.VhKFH8xPt0yefK3t]{Abrir a ficha}</p></div></div></div></div>",
+      "content": "<div class=\"letras-miudas\"><p>Dez fichas de nível 1, uma por Classe, sem repetir Povo, Terra Natal nem história. Todas têm um motivo para aceitar o contrato e três vínculos com as outras. Vale o vínculo de quem estiver na mesa; os outros se ignoram.</p><p><strong>Antes de jogar:</strong> depois da escolha, dê a cada jogador a permissão de Dono na ficha. Esta página é só sua: ela diz onde cada história encosta na aventura.</p><div class=\"bsa-cards\"><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-novelo.webp\"><div><h3>Seu Novelo Sem-Fim</h3><p><strong>Bardo, Spithra.</strong> O contador de histórias que nunca chegou a um final.</p><p><strong>Na aventura:</strong> Quer o final da história. Deixe que a mesa o ajude a narrar o epílogo: é o primeiro final que ele consegue contar.</p><p>@UUID[Actor.w6ABRJAOXh8FColp]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-tibia.webp\"><div><h3>Tíbia</h3><p><strong>Masmorreiro, Esqueleto.</strong> A exploradora que já morreu numa masmorra e voltou ao trabalho na segunda-feira.</p><p><strong>Na aventura:</strong> O crachá azul é da FCS. Se quiser usar, Odete ou Nivaldo reconhecem o modelo antigo: ela trabalhava lá. O cargo e o motivo ficam com você e com quem joga.</p><p>@UUID[Actor.BbxPqyCBQSlhbL2A]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-filomeno.webp\"><div><h3>T. Filomeno Trevo</h3><p><strong>Gnomo, Gnomo.</strong> O gnomo que apresenta bichos solitários uns aos outros.</p><p><strong>Na aventura:</strong> O Censo dos Últimos é o espelho do Leviatã, que passou a vida achando que era o único. Dê a ele a cena de dizer que não é.</p><p>@UUID[Actor.oNrlONmYKKHH8fSB]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-salvia.webp\"><div><h3>Dama Sálvia Casca-Grossa</h3><p><strong>Cavaleiro Errante, Toruga.</strong> A cavaleira que carrega uma bandeira branca para a batalha.</p><p><strong>Na aventura:</strong> A sala do trono pode acabar em acordo. A bandeira branca foi feita para isso.</p><p>@UUID[Actor.j4yMdgf7flD0k00L]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-tonho.webp\"><div><h3>Tonho Concha</h3><p><strong>Parça Leal, Pantalão.</strong> O cozinheiro gigante que lê contrato em voz alta.</p><p><strong>Na aventura:</strong> Lica pode ser uma das 43 pessoas da Vila Bucho, na cozinha, ao lado de Ebbra. O pedido de desculpas cabe num almoço.</p><p>@UUID[Actor.1HsvoNfDETqBz0LP]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-alfinete.webp\"><div><h3>Alfinete</h3><p><strong>Malandro, Faerie.</strong> A arrombadora que entra pelo buraco da fechadura.</p><p><strong>Na aventura:</strong> Passa por fechaduras, grades e cabos. As gaiolas (10) e o cofre (12) são o palco dela. A dívida com Odete some se a prova do sumiço aparecer.</p><p>@UUID[Actor.KxmfxiSuR9YVc4k6]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-esporadica.webp\"><div><h3>Esporádica</h3><p><strong>Witch, Gogomelo.</strong> A bruxinha-cogumelo que leva tudo ao pé da letra.</p><p><strong>Na aventura:</strong> O sonho das três noites é do Leviatã, que não dorme há três meses. Ela pode devolvê-lo.</p><p>@UUID[Actor.4OmfeNG6BK4u4C2C]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-guiche.webp\"><div><h3>Guichê Nove</h3><p><strong>Wizard, Sputter-Person.</strong> O caixa de banco automático que engoliu uma moeda mágica.</p><p><strong>Na aventura:</strong> Metal + Story faz cabos e alavancas contarem quem os instalou. É um caminho novo para a verdade sobre Izzek.</p><p>@UUID[Actor.0IRVYKXzftU8HYpl]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-vesper.webp\"><div><h3>Vésper Crina-de-Breu</h3><p><strong>Unicorn, Unicorn.</strong> A unicórnio veterana que está cansada de ser chamada de fofa.</p><p><strong>Na aventura:</strong> Pergunta pelos bichos engaiolados: a resposta está nas gaiolas (10). Conversa com Gary e May. A barriga conta como terreno alagado, se você quiser dar o bônus de pântano.</p><p>@UUID[Actor.2mfNBtGBOia7BDyu]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-casimiro.webp\"><div><h3>Casimiro Pinça-d’Ouro</h3><p><strong>Tycoon, Krabrak.</strong> O ex-rei das pérolas, falido de tudo menos da pose.</p><p><strong>Na aventura:</strong> A remessa de pérolas pode estar no cofre (12) ou enfeitando a Vila Bucho. Ficar com elas ou deixá-las é a pergunta da sessão.</p><p>@UUID[Actor.VhKFH8xPt0yefK3t]{Abrir a ficha}</p></div></div></div></div>",
       "markdown": ""
      },
      "image": {},

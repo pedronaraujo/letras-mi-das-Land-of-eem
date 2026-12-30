@@ -146,7 +146,8 @@ VINC=[('novelo','Tíbia é a única que já ouviu uma história minha inteira. E
 ('alfinete','Testo as poções da Esporádica. Já fui azul, já fui duas e já fui muito educada. Essa última foi horrível.','esporadica','Alfinete bebe tudo o que eu preparo. O índice de sobrevivência dela é de cem por cento, até agora.'),
 ('esporadica','Guichê Nove entende o que as palavras dizem, em vez do que as pessoas querem dizer. É um alívio.','guiche','Esporádica e eu passamos uma tarde tentando entender a expressão “tempo é dinheiro”. O câmbio não fecha.'),
 ('vesper','Já julguei o Casimiro. Estou esperando ele provar que errei. Sem pressa, tenho séculos.','casimiro','Vésper me olha como se eu fosse um cabo de bengala. Vou conquistá-la. Todo mundo tem um preço, ou um torrão de açúcar.')]
-PROFX={'pocket-sized':'Esconder-se'}
+# na ficha, o Povo aparece no singular
+SING={'Esqueletos':'Esqueleto','Gnomos':'Gnomo','Torugas':'Toruga','Pantalões':'Pantalão','Gogomelos':'Gogomelo','Unicorns':'Unicorn'}
 def montar(gid,ST,MOD,token,folder,html):
     d=json.load(open(f'{PAT}/data/criacao.json')); I=json.load(open(f'{PAT}/data/dev-itens.json')); out=[]
     ic=lambda n,sis:f'modules/eem-traducao-ptbr/assets/icones/{n}.svg' if sis else f'modules/eem-patreon/assets/icones/{n}.svg'
@@ -191,13 +192,13 @@ def montar(gid,ST,MOD,token,folder,html):
         for j,(m,nome,desc) in enumerate(p['eq']):
             i,icn,sl,us,tr,cu,*ds=MUN[m]; us=p.get('usos',{}).get(m,us)
             ds=(ds[0] if ds else ''); txt=(f'<p>{desc}</p>' if desc else '')+(f'<p><em>{m}</em></p>' if m.split(' [')[0].lower() not in nome.lower() else '')+ds
-            add({'name':nome,'type':'gear','img':ic(icn,bool(i)),'system':{'description':txt,'collapsed':True,'slots':sl,'usage':us,'traitType':tr,'worn':False,'cost':cu},'_stats':{**ST,'compendiumSource':f'Compendium.land-of-eem-rpg.mundane-items.Item.{i}' if i else None}},f'eq{j}')
+            add({'name':nome,'type':'gear','img':ic(icn,bool(i)),'system':{'description':txt,'collapsed':True,'slots':sl,'usage':us,'traitType':tr,'worn':j==0 and (tr in('bladed','blunt','polearm','ranged') or m=='Harpa'),'cost':cu},'_stats':{**ST,'compendiumSource':f'Compendium.land-of-eem-rpg.mundane-items.Item.{i}' if i else None}},f'eq{j}')
         add({'name':p['tesouro'][0],'type':'gear','img':ic('amuleto',True),'system':{'description':f'<p>{p["tesouro"][1]}</p><p><em>Lembrança: não ocupa Espaço.</em></p>','collapsed':True,'slots':0,'usage':'','traitType':'trinket','worn':False,'cost':''},'_stats':ST},'tesouro')
         usado=sum(int(x['system']['slots']) for x in docs if x['type']=='gear'); inv=20+sk['might']+sk['vitality']
         assert usado<=inv,(p['k'],usado,inv)
         falta=[e for e in eqt if e not in [m for m,_,_ in p['eq']] and not(e=='Corda' and 'Corda de 15 m' in [m for m,_,_ in p['eq']]) and not e.startswith('Isqueiro (')]
         cor=c['coragem']['base']+at['vim']; pm=3+at['knowhow']; P=lambda x:f'<p>{x}</p>'
-        s={'pronouns':p['pron'],'size':p['tam'],'class':c['nome'],'folk':pv['nome'],'homeland':t['nome'],'level':1,'xp':int(pv.get('xp_inicial') or 0),'attributes':at,'skills':sk,
+        s={'pronouns':p['pron'],'size':p['tam'],'class':c['nome'],'folk':SING.get(pv['nome'],pv['nome']),'homeland':t['nome'],'level':1,'xp':int(pv.get('xp_inicial') or 0),'attributes':at,'skills':sk,
          'courage':{'max':cor,'value':cor+dcor},'attack':at['vigor'],'defense':-at['knack'],'block':0,'dreadDie':c['pavor'],'dreadMod':0,'dread':f"1{c['pavor']}",'qp':{'max':pm,'value':pm+dqp},'questPoints':pm,
          'inventory':{'max':inv,'value':0,'slots':0,'overburdened':False},'proficiencies':list(p['prof']),'deficiencies':[pv['extra']['deficiencia']] if (pv.get('extra') or {}).get('deficiencia') else [],
          'coins':{'copper':p.get('moedas',0),'silver':0,'gold':0,'ancient':0},'crafting':{'materials':p.get('materiais',0)},
