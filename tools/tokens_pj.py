@@ -4,7 +4,7 @@ from PIL import Image,ImageDraw,ImageFilter
 import numpy as np, personagens as P
 ART='/home/claude/art'; OUT=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'assets')
 # centro e raio do recorte na arte de 864x1152
-C={'novelo':(430,262,245),'tibia':(435,270,235),'filomeno':(470,335,290),'salvia':(480,385,290),'tonho':(450,270,235),'alfinete':(465,320,245),'esporadica':(425,335,290),'guiche':(395,320,275),'vesper':(300,320,285),'casimiro':(445,300,265)}
+C={'novelo':(430,262,245),'tibia':(435,270,235),'filomeno':(470,335,290),'salvia':(480,385,290),'tonho':(450,270,235),'alfinete':(465,320,245),'esporadica':(425,335,290),'guiche':(395,320,275),'cubiculo':(330,440,300),'casimiro':(445,300,265)}
 JAN={'tonho':(80,81),'salvia':(38,130)}   # onde a figura pode passar por cima do anel (graus)
 APAGA={'tibia':(0,0,262,420),'casimiro':(0,0,245,640)}   # pedaços soltos que sobrariam no recorte
 S=1024; R=430; CX,CY=512,560

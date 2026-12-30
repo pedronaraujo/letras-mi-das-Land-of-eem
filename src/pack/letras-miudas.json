@@ -3249,7 +3249,7 @@
     "ideals": "<p>Inspirar alguém a mudar de vida e abandonar maus hábitos.</p>",
     "flaws": "<p>Meter o nariz onde não é chamado.</p>",
     "personalQuest": "<p>Terminar o Censo dos Últimos e provar que ninguém é o único da sua espécie.</p>",
-    "relationships": "<p>Observei ________ de longe por anos, para o censo. Prometo que é menos estranho do que parece.</p><p><strong>Se estiverem no grupo:</strong></p><ul><li><strong>Tíbia.</strong> Desenterrei Tíbia por engano. Ela saiu correndo com minha pá e nunca a devolveu.</li><li><strong>Esporádica.</strong> Ensinei Esporádica a ler. Ela agora corrige as placas das estradas.</li><li><strong>Vésper Crina-de-Breu.</strong> Discuto com Vésper há cem anos sobre quem cuida melhor da natureza. É a melhor parte do meu século.</li></ul>",
+    "relationships": "<p>Observei ________ de longe por anos, para o censo. Prometo que é menos estranho do que parece.</p><p><strong>Se estiverem no grupo:</strong></p><ul><li><strong>Tíbia.</strong> Desenterrei Tíbia por engano. Ela saiu correndo com minha pá e nunca a devolveu.</li><li><strong>Esporádica.</strong> Ensinei Esporádica a ler. Ela agora corrige as placas das estradas.</li><li><strong>Cubículo Cintilante.</strong> Registrei Cubículo no censo como “unicórnio, com observações”. Ele me pediu para apagar as observações.</li></ul>",
     "campaignNotes": "<p><em>O gnomo que apresenta bichos solitários uns aos outros.</em></p><p><strong>Jeito:</strong> Educadíssimo e indiscreto. Conversa com a comida antes de comê-la. Passa mal, de verdade, quando tenta mentir.</p><p><strong>Uma fala:</strong> “Com licença, senhor caranguejo. O senhor é casado?”</p><p><strong>Na mesa:</strong> Conhecimento e natureza. Invente fatos históricos, negocie com bichos e resolva saltos impossíveis com os Pés Mágicos.</p>"
    },
    "prototypeToken": {
@@ -3974,7 +3974,7 @@
     "ideals": "<p>Mediar a paz.</p>",
     "flaws": "<p>Dizer verdades duras.</p>",
     "personalQuest": "<p>Conseguir as assinaturas da primeira trégua entre os torugas e os orques das Colinas Pingantes. Faltam onze.</p>",
-    "relationships": "<p>________ quer ser meu escudeiro. Já expliquei que o trabalho é quase todo segurar a escadinha.</p><p><strong>Se estiverem no grupo:</strong></p><ul><li><strong>Tonho Concha.</strong> Minhas mãos só param de tremer quando tomo a sopa do Tonho. Ele acha que é o tempero.</li><li><strong>Vésper Crina-de-Breu.</strong> Perguntei a Vésper, com toda a educação, se podia montá-la. Ainda estamos trabalhando no assunto.</li><li><strong>Casimiro Pinça-d’Ouro.</strong> Fui mediadora na greve dos mergulhadores do Casimiro. Ele perdeu e me agradeceu.</li></ul>",
+    "relationships": "<p>________ quer ser meu escudeiro. Já expliquei que o trabalho é quase todo segurar a escadinha.</p><p><strong>Se estiverem no grupo:</strong></p><ul><li><strong>Tonho Concha.</strong> Minhas mãos só param de tremer quando tomo a sopa do Tonho. Ele acha que é o tempero.</li><li><strong>Cubículo Cintilante.</strong> Perguntei a Cubículo, com toda a educação, se podia montá-lo. Ele borbulhou de alegria. Levei três dias para secar.</li><li><strong>Casimiro Pinça-d’Ouro.</strong> Fui mediadora na greve dos mergulhadores do Casimiro. Ele perdeu e me agradeceu.</li></ul>",
     "campaignNotes": "<p><em>A cavaleira que carrega uma bandeira branca para a batalha.</em></p><p><strong>Jeito:</strong> Treme antes de cada luta e vai assim mesmo. Pede licença ao golpear. Desmonta com uma escadinha.</p><p><strong>Uma fala:</strong> “Eu preferia conversar. Mas a lança está aqui, se o senhor insistir.”</p><p><strong>Na mesa:</strong> Linha de frente e liderança. Aguenta golpes, comanda os aliados e transforma briga em negociação.</p>"
    },
    "prototypeToken": {
@@ -7670,20 +7670,20 @@
    }
   },
   {
-   "_id": "2mfNBtGBOia7BDyu",
-   "name": "Vésper Crina-de-Breu",
+   "_id": "F0HJiOzFjSozKdRL",
+   "name": "Cubículo Cintilante",
    "type": "player",
-   "img": "modules/letras-miudas-eem/assets/retratos/pj-vesper.webp",
+   "img": "modules/letras-miudas-eem/assets/retratos/pj-cubiculo.webp",
    "folder": "kf1XQm5PjbMZ2YwL",
    "sort": 800,
    "system": {
-    "pronouns": "ela/dela",
-    "size": "big",
+    "pronouns": "ele/dele",
+    "size": "medium",
     "class": "Unicorn",
-    "folk": "Unicorn",
+    "folk": "Gosma Gelatinosa",
     "homeland": "Thalatos",
     "level": 1,
-    "xp": 4,
+    "xp": 0,
     "attributes": {
      "vim": 0,
      "vigor": 2,
@@ -7691,9 +7691,9 @@
      "knowhow": 1
     },
     "skills": {
-     "charm": 0,
+     "charm": 1,
      "inspire": 0,
-     "mettle": 1,
+     "mettle": 0,
      "perception": 1,
      "athletics": 2,
      "intimidate": 1,
@@ -7743,15 +7743,15 @@
     "crafting": {
      "materials": 0
     },
-    "backstory": "<p>Guardei um brejo por duzentos anos. Ninguém faz canção sobre brejo. Um dia ele secou, e eu saí para achar quem puxou a tampa.</p><p><strong>Por que aceitei este contrato:</strong> Um dos navios levava bichos engaiolados. Perguntei por eles no porto. Ninguém tinha pensado em perguntar.</p><p><strong>Aliado:</strong> Coaxo, um velho sapo-barqueiro que me chama de “menina”.</p><p><strong>Rival:</strong> Dom Chifrônio, fabricante de cabos de bengala. Adivinhe do quê.</p>",
-    "ideals": "<p>Salvar alguém indefeso do perigo.</p>",
-    "flaws": "<p>Julgar alguém precipitadamente.</p>",
-    "personalQuest": "<p>Achar quem secou o meu brejo e fazê-lo devolver a água, balde por balde.</p>",
-    "relationships": "<p>________ não faria mal a uma mosca. Alguém precisa fazer isso por ele, então faço eu.</p><p><strong>Se estiverem no grupo:</strong></p><ul><li><strong>T. Filomeno Trevo.</strong> Filomeno fala demais, pergunta demais e tem razão demais. Eu mordo quem disser que gosto dele.</li><li><strong>Dama Sálvia Casca-Grossa.</strong> Dama Sálvia foi a única que pediu licença. A resposta foi não. Mas foi um não respeitoso.</li><li><strong>Casimiro Pinça-d’Ouro.</strong> Já julguei o Casimiro. Estou esperando ele provar que errei. Sem pressa, tenho séculos.</li></ul>",
-    "campaignNotes": "<p><em>A unicórnio veterana que está cansada de ser chamada de fofa.</em></p><p><strong>Jeito:</strong> Seca, irônica, de poucas palavras. Relincha de desgosto. Flores nascem onde ela pisa, e ela finge que não viu.</p><p><strong>Uma fala:</strong> “Se alguém disser ‘arco-íris’, vai a pé.”</p><p><strong>Na mesa:</strong> Força e proteção. Corre, arromba e cura todo mundo com flores. Pode queimar Coragem para bater mais forte. Sem mãos: peça ajuda para maçanetas.</p>"
+    "backstory": "<p>Eu morava no canto de uma masmorra e engoli um aventureiro que levava um chifre na mochila. O aventureiro eu devolvi. O chifre ficou. Desde então, sei quem eu sou.</p><p><strong>Por que aceitei este contrato:</strong> Encomendei um espelho de corpo inteiro, e ele estava num desses navios. Nunca vi um unicórnio de perto.</p><p><strong>Aliado:</strong> Bartô, o aventureiro devolvido. Manda cartões no meu aniversário e a conta da lavanderia.</p><p><strong>Rival:</strong> Dom Chifrônio, fabricante de cabos de bengala, que jura ser o dono legítimo do chifre.</p>",
+    "ideals": "<p>Encorajar alguém a seguir seus sonhos.</p>",
+    "flaws": "<p>Recusar pagamento por um trabalho bem feito.</p>",
+    "personalQuest": "<p>Chegar a Thalatos, a terra dos unicórnios, e ser recebido como um filho que volta para casa.</p>",
+    "relationships": "<p>________ perguntou, na frente de todo mundo, onde estavam as minhas patas. Estou trabalhando no perdão.</p><p><strong>Se estiverem no grupo:</strong></p><ul><li><strong>T. Filomeno Trevo.</strong> Filomeno me pôs no censo como unicórnio. É o documento mais importante que já engoli.</li><li><strong>Dama Sálvia Casca-Grossa.</strong> Dama Sálvia foi a primeira a pedir licença para me montar. Afundou até a cintura e agradeceu.</li><li><strong>Casimiro Pinça-d’Ouro.</strong> Casimiro assinou meu certificado de unicórnio legítimo. Um cavalheiro.</li></ul>",
+    "campaignNotes": "<p><em>O cubo gelatinoso que engoliu um chifre e tem certeza de que é um unicórnio.</em></p><p><strong>Jeito:</strong> Digno, elegante e cheio de coisas boiando. Não fala a Língua do Povo: borbulha, relincha e gesticula com um esfregão que usa de crina. Magoa-se com a palavra “gosma”.</p><p><strong>Uma fala:</strong> “Blop, blop, HIIIN.” (Tradução: “Suba, nobre viajante.”)</p><p><strong>Na mesa:</strong> Força e resgate. Carregue um aliado em cima (ou dentro), queime Coragem para agir duas vezes numa rodada, cure todos com flores e passe por qualquer fresta.</p>"
    },
    "prototypeToken": {
-    "name": "Vésper Crina-de-Breu",
+    "name": "Cubículo Cintilante",
     "displayName": 30,
     "actorLink": true,
     "appendNumber": false,
@@ -7759,7 +7759,7 @@
     "width": 1,
     "height": 1,
     "texture": {
-     "src": "modules/letras-miudas-eem/assets/tokens/pj-vesper.webp",
+     "src": "modules/letras-miudas-eem/assets/tokens/pj-cubiculo.webp",
      "anchorX": 0.5,
      "anchorY": 0.5,
      "fit": "contain",
@@ -7793,14 +7793,14 @@
      "type": "perk",
      "img": "modules/eem-patreon/assets/icones/mochila.svg",
      "system": {
-      "description": "<p>@UUID[Compendium.eem-patreon.classes.Item.VesVsIXr8EkiWAih]{Texto completo no compêndio}</p>",
+      "description": "<p><strong>No caso dele:</strong> armas afundam no corpo e viram decoração. Sela e barda servem.</p><p>@UUID[Compendium.eem-patreon.classes.Item.VesVsIXr8EkiWAih]{Texto completo no compêndio}</p>",
       "collapsed": true,
       "source": "Unicorn"
      },
      "flags": {
       "letras-miudas-eem": {
        "fonte": "Compendium.eem-patreon.classes.Item.VesVsIXr8EkiWAih",
-       "nota": "",
+       "nota": "<p><strong>No caso dele:</strong> armas afundam no corpo e viram decoração. Sela e barda servem.</p>",
        "patreon": {}
       }
      },
@@ -7815,7 +7815,7 @@
       "duplicateSource": null,
       "exportSource": null
      },
-     "_id": "fTnGsRrzK08YWuKH",
+     "_id": "vU3y0DlVTedI6qSM",
      "effects": [],
      "folder": null,
      "sort": 0,
@@ -7828,14 +7828,14 @@
      "type": "perk",
      "img": "modules/eem-patreon/assets/icones/cavalo.svg",
      "system": {
-      "description": "<p>@UUID[Compendium.eem-patreon.classes.Item.xmW8ijL91zKVX3nj]{Texto completo no compêndio}</p>",
+      "description": "<p><strong>No caso dele:</strong> o passageiro vai na sela, em cima. Quem escorrega vai dentro, prendendo a respiração.</p><p>@UUID[Compendium.eem-patreon.classes.Item.xmW8ijL91zKVX3nj]{Texto completo no compêndio}</p>",
       "collapsed": true,
       "source": "Unicorn"
      },
      "flags": {
       "letras-miudas-eem": {
        "fonte": "Compendium.eem-patreon.classes.Item.xmW8ijL91zKVX3nj",
-       "nota": "",
+       "nota": "<p><strong>No caso dele:</strong> o passageiro vai na sela, em cima. Quem escorrega vai dentro, prendendo a respiração.</p>",
        "patreon": {}
       }
      },
@@ -7850,7 +7850,7 @@
       "duplicateSource": null,
       "exportSource": null
      },
-     "_id": "EplkzB8ovEOSundN",
+     "_id": "cKQ2rxrFiBtlEC6U",
      "effects": [],
      "folder": null,
      "sort": 1000,
@@ -7885,7 +7885,7 @@
       "duplicateSource": null,
       "exportSource": null
      },
-     "_id": "6SGkvSf985jzVlxk",
+     "_id": "XRoHHPcBUOyoKNhT",
      "effects": [],
      "folder": null,
      "sort": 2000,
@@ -7894,18 +7894,18 @@
      }
     },
     {
-     "name": "Dark",
+     "name": "Neon",
      "type": "perk",
-     "img": "modules/eem-patreon/assets/icones/olhos_escuro.svg",
+     "img": "modules/eem-patreon/assets/icones/sol.svg",
      "system": {
-      "description": "<p>@UUID[Compendium.eem-patreon.classes.Item.6ljdlbvvuGS0Afxa]{Texto completo no compêndio}</p>",
+      "description": "<p><strong>No caso dele:</strong> a crina é um esfregão de sete cores, usado com muito orgulho.</p><p>@UUID[Compendium.eem-patreon.classes.Item.Qzp03X7nYYUvMQw3]{Texto completo no compêndio}</p>",
       "collapsed": true,
       "source": "Unicorn"
      },
      "flags": {
       "letras-miudas-eem": {
-       "fonte": "Compendium.eem-patreon.classes.Item.6ljdlbvvuGS0Afxa",
-       "nota": "",
+       "fonte": "Compendium.eem-patreon.classes.Item.Qzp03X7nYYUvMQw3",
+       "nota": "<p><strong>No caso dele:</strong> a crina é um esfregão de sete cores, usado com muito orgulho.</p>",
        "patreon": {}
       }
      },
@@ -7916,11 +7916,11 @@
       "createdTime": 1798650000000,
       "modifiedTime": 1798650000000,
       "lastModifiedBy": null,
-      "compendiumSource": "Compendium.eem-patreon.classes.Item.6ljdlbvvuGS0Afxa",
+      "compendiumSource": "Compendium.eem-patreon.classes.Item.Qzp03X7nYYUvMQw3",
       "duplicateSource": null,
       "exportSource": null
      },
-     "_id": "7yZp7ekHIneCYXxj",
+     "_id": "6zW9wxkdjJXlRQXn",
      "effects": [],
      "folder": null,
      "sort": 3000,
@@ -7955,7 +7955,7 @@
       "duplicateSource": null,
       "exportSource": null
      },
-     "_id": "bNTDVdPa7Tk6EEZJ",
+     "_id": "BcYqQ6oMMUcaNkLz",
      "effects": [],
      "folder": null,
      "sort": 4000,
@@ -7968,14 +7968,14 @@
      "type": "ability",
      "img": "modules/eem-patreon/assets/icones/ferradura.svg",
      "system": {
-      "description": "<p>@UUID[Compendium.eem-patreon.classes.Item.qsUOAktHs6cMFDtw]{Texto completo no compêndio}</p>",
+      "description": "<p><strong>No caso dele:</strong> não há cascos. Ele quica, e faz questão de chamar de galope.</p><p>@UUID[Compendium.eem-patreon.classes.Item.qsUOAktHs6cMFDtw]{Texto completo no compêndio}</p>",
       "collapsed": true,
       "source": "Unicorn"
      },
      "flags": {
       "letras-miudas-eem": {
        "fonte": "Compendium.eem-patreon.classes.Item.qsUOAktHs6cMFDtw",
-       "nota": "",
+       "nota": "<p><strong>No caso dele:</strong> não há cascos. Ele quica, e faz questão de chamar de galope.</p>",
        "patreon": {
         "aprimorada": false
        }
@@ -7992,7 +7992,7 @@
       "duplicateSource": null,
       "exportSource": null
      },
-     "_id": "YiTQW3iKz4crC3EH",
+     "_id": "IdwVAkjWTbi8fKVJ",
      "effects": [],
      "folder": null,
      "sort": 5000,
@@ -8005,14 +8005,14 @@
      "type": "ability",
      "img": "modules/eem-patreon/assets/icones/mao_cura.svg",
      "system": {
-      "description": "<p>@UUID[Compendium.eem-patreon.classes.Item.hYSllo35YGyOteCN]{Texto completo no compêndio}</p>",
+      "description": "<p><strong>No caso dele:</strong> as flores brotam da poça que ele deixa por onde passa.</p><p>@UUID[Compendium.eem-patreon.classes.Item.hYSllo35YGyOteCN]{Texto completo no compêndio}</p>",
       "collapsed": true,
       "source": "Unicorn"
      },
      "flags": {
       "letras-miudas-eem": {
        "fonte": "Compendium.eem-patreon.classes.Item.hYSllo35YGyOteCN",
-       "nota": "",
+       "nota": "<p><strong>No caso dele:</strong> as flores brotam da poça que ele deixa por onde passa.</p>",
        "patreon": {
         "aprimorada": false
        }
@@ -8029,7 +8029,7 @@
       "duplicateSource": null,
       "exportSource": null
      },
-     "_id": "nNH7lSlpK1GaEQZQ",
+     "_id": "7sfZSiwDmqSdxXvc",
      "effects": [],
      "folder": null,
      "sort": 6000,
@@ -8038,17 +8038,17 @@
      }
     },
     {
-     "name": "Bulky Build",
+     "name": "Faro para Gemas",
      "type": "perk",
-     "img": "modules/eem-patreon/assets/icones/pedra.svg",
+     "img": "modules/eem-patreon/assets/icones/gema.svg",
      "system": {
-      "description": "<p>@UUID[Compendium.eem-patreon.povos.Item.NPpuyoROyJbl0oR4]{Texto completo no compêndio}</p>",
+      "description": "<p>@UUID[Compendium.eem-patreon.povos.Item.WpfDweuLpAZyoDlm]{Texto completo no compêndio}</p>",
       "collapsed": true,
       "source": "Ancestral"
      },
      "flags": {
       "letras-miudas-eem": {
-       "fonte": "Compendium.eem-patreon.povos.Item.NPpuyoROyJbl0oR4",
+       "fonte": "Compendium.eem-patreon.povos.Item.WpfDweuLpAZyoDlm",
        "nota": "",
        "patreon": {}
       }
@@ -8060,11 +8060,11 @@
       "createdTime": 1798650000000,
       "modifiedTime": 1798650000000,
       "lastModifiedBy": null,
-      "compendiumSource": "Compendium.eem-patreon.povos.Item.NPpuyoROyJbl0oR4",
+      "compendiumSource": "Compendium.eem-patreon.povos.Item.WpfDweuLpAZyoDlm",
       "duplicateSource": null,
       "exportSource": null
      },
-     "_id": "ePhsFK7FpFVQC41i",
+     "_id": "l2p2ZTFu2aVwlISR",
      "effects": [],
      "folder": null,
      "sort": 7000,
@@ -8073,17 +8073,17 @@
      }
     },
     {
-     "name": "Fast",
+     "name": "Corpo de Geleia",
      "type": "perk",
-     "img": "modules/eem-patreon/assets/icones/bota.svg",
+     "img": "modules/eem-patreon/assets/icones/gosma.svg",
      "system": {
-      "description": "<p>@UUID[Compendium.eem-patreon.povos.Item.QtWQ5GzgRr76pFHu]{Texto completo no compêndio}</p>",
+      "description": "<p>@UUID[Compendium.eem-patreon.povos.Item.EUb20E5qQcVYuhoD]{Texto completo no compêndio}</p>",
       "collapsed": true,
       "source": "Ancestral"
      },
      "flags": {
       "letras-miudas-eem": {
-       "fonte": "Compendium.eem-patreon.povos.Item.QtWQ5GzgRr76pFHu",
+       "fonte": "Compendium.eem-patreon.povos.Item.EUb20E5qQcVYuhoD",
        "nota": "",
        "patreon": {}
       }
@@ -8095,11 +8095,11 @@
       "createdTime": 1798650000000,
       "modifiedTime": 1798650000000,
       "lastModifiedBy": null,
-      "compendiumSource": "Compendium.eem-patreon.povos.Item.QtWQ5GzgRr76pFHu",
+      "compendiumSource": "Compendium.eem-patreon.povos.Item.EUb20E5qQcVYuhoD",
       "duplicateSource": null,
       "exportSource": null
      },
-     "_id": "wo2wEcmEhWcINec5",
+     "_id": "cNrYFt9fAVS1Z3Oe",
      "effects": [],
      "folder": null,
      "sort": 8000,
@@ -8108,17 +8108,17 @@
      }
     },
     {
-     "name": "All Hooves",
+     "name": "Barreira do Idioma",
      "type": "quirk",
-     "img": "modules/eem-patreon/assets/icones/ferradura.svg",
+     "img": "modules/eem-patreon/assets/icones/fala.svg",
      "system": {
-      "description": "<p>@UUID[Compendium.eem-patreon.povos.Item.bMJTXRjE5U45qKRu]{Texto completo no compêndio}</p>",
+      "description": "<p>@UUID[Compendium.eem-patreon.povos.Item.VkuUti0OSwrg52Bv]{Texto completo no compêndio}</p>",
       "collapsed": true,
       "source": "Ancestral"
      },
      "flags": {
       "letras-miudas-eem": {
-       "fonte": "Compendium.eem-patreon.povos.Item.bMJTXRjE5U45qKRu",
+       "fonte": "Compendium.eem-patreon.povos.Item.VkuUti0OSwrg52Bv",
        "nota": "",
        "patreon": {}
       }
@@ -8130,11 +8130,11 @@
       "createdTime": 1798650000000,
       "modifiedTime": 1798650000000,
       "lastModifiedBy": null,
-      "compendiumSource": "Compendium.eem-patreon.povos.Item.bMJTXRjE5U45qKRu",
+      "compendiumSource": "Compendium.eem-patreon.povos.Item.VkuUti0OSwrg52Bv",
       "duplicateSource": null,
       "exportSource": null
      },
-     "_id": "IfwQshCPZrWn0Os8",
+     "_id": "A17Sg3UjPuP4GuCY",
      "effects": [],
      "folder": null,
      "sort": 9000,
@@ -8143,11 +8143,11 @@
      }
     },
     {
-     "name": "Frasco com a última água do brejo",
+     "name": "O chifre",
      "type": "gear",
      "img": "modules/eem-traducao-ptbr/assets/icones/amuleto.svg",
      "system": {
-      "description": "<p>Pendurado no pescoço por uma tira de couro. Ela não bebe, por mais que tenha sede.</p><p><em>Lembrança: não ocupa Espaço.</em></p>",
+      "description": "<p>Flutua bem no alto do cubo, apontado para a frente. Moram ali também uma meia, uma xícara e um peixe de brinquedo.</p><p><em>Lembrança: não ocupa Espaço.</em></p>",
       "collapsed": true,
       "slots": 0,
       "usage": "",
@@ -8166,7 +8166,7 @@
       "duplicateSource": null,
       "exportSource": null
      },
-     "_id": "y0ml5caOqYIDiZc0",
+     "_id": "S3iTO08XyNduHNGw",
      "effects": [],
      "flags": {},
      "folder": null,
@@ -8184,7 +8184,7 @@
     "eem-patreon": {
      "criacao": {
       "classe": "unicorn",
-      "povo": "unicorn",
+      "povo": "gelatinous-goos",
       "terra": "thalatos",
       "profissoes": []
      }
@@ -8280,7 +8280,7 @@
     "ideals": "<p>Orquestrar um plano mirabolante.</p>",
     "flaws": "<p>Fazer um negócio dar errado.</p>",
     "personalQuest": "<p>Reconstruir meu império das pérolas, desta vez pagando salário justo a quem mergulha.</p>",
-    "relationships": "<p>Convenci ________ a investir numa ideia que ainda não deu certo. A palavra importante é “ainda”.</p><p><strong>Se estiverem no grupo:</strong></p><ul><li><strong>Tíbia.</strong> Financiei uma expedição de Tíbia. Ela não achou tesouro, mas me mandou um cartão-postal lindo.</li><li><strong>Dama Sálvia Casca-Grossa.</strong> Dama Sálvia me fez perder uma greve. Foi o melhor conselho de negócios que já recebi.</li><li><strong>Vésper Crina-de-Breu.</strong> Vésper me olha como se eu fosse um cabo de bengala. Vou conquistá-la. Todo mundo tem um preço, ou um torrão de açúcar.</li></ul>",
+    "relationships": "<p>Convenci ________ a investir numa ideia que ainda não deu certo. A palavra importante é “ainda”.</p><p><strong>Se estiverem no grupo:</strong></p><ul><li><strong>Tíbia.</strong> Financiei uma expedição de Tíbia. Ela não achou tesouro, mas me mandou um cartão-postal lindo.</li><li><strong>Dama Sálvia Casca-Grossa.</strong> Dama Sálvia me fez perder uma greve. Foi o melhor conselho de negócios que já recebi.</li><li><strong>Cubículo Cintilante.</strong> Vendi a Cubículo um certificado de unicórnio legítimo. Ele o emoldurou por dentro. Tentei devolver o dinheiro e ele não aceitou.</li></ul>",
     "campaignNotes": "<p><em>O ex-rei das pérolas, falido de tudo menos da pose.</em></p><p><strong>Jeito:</strong> Anda de lado com muita dignidade. Aperta mãos com cuidado exagerado. Chama fracasso de “fase de investimento”.</p><p><strong>Uma fala:</strong> “Não estou falido. Estou entre fortunas.”</p><p><strong>Na mesa:</strong> Negociação e recursos. Convença, compre e mande o assistente resolver. Quando a conversa acaba, tem duas pinças que quebram quase tudo.</p>"
    },
    "prototypeToken": {
@@ -10963,7 +10963,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<div class=\"letras-miudas\"><p>Dez fichas de nível 1, uma por Classe, sem repetir Povo, Terra Natal nem história. Todas têm um motivo para aceitar o contrato e três vínculos com as outras. Vale o vínculo de quem estiver na mesa; os outros se ignoram.</p><p><strong>Antes de jogar:</strong> depois da escolha, dê a cada jogador a permissão de Dono na ficha. Esta página é só sua: ela diz onde cada história encosta na aventura.</p><div class=\"bsa-cards\"><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-novelo.webp\"><div><h3>Seu Novelo Sem-Fim</h3><p><strong>Bardo, Spithra.</strong> O contador de histórias que nunca chegou a um final.</p><p><strong>Na aventura:</strong> Quer o final da história. Deixe que a mesa o ajude a narrar o epílogo: é o primeiro final que ele consegue contar.</p><p>@UUID[Actor.w6ABRJAOXh8FColp]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-tibia.webp\"><div><h3>Tíbia</h3><p><strong>Masmorreiro, Esqueleto.</strong> A exploradora que já morreu numa masmorra e voltou ao trabalho na segunda-feira.</p><p><strong>Na aventura:</strong> O crachá azul é da FCS. Se quiser usar, Odete ou Nivaldo reconhecem o modelo antigo: ela trabalhava lá. O cargo e o motivo ficam com você e com quem joga.</p><p>@UUID[Actor.BbxPqyCBQSlhbL2A]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-filomeno.webp\"><div><h3>T. Filomeno Trevo</h3><p><strong>Gnomo, Gnomo.</strong> O gnomo que apresenta bichos solitários uns aos outros.</p><p><strong>Na aventura:</strong> O Censo dos Últimos é o espelho do Leviatã, que passou a vida achando que era o único. Dê a ele a cena de dizer que não é.</p><p>@UUID[Actor.oNrlONmYKKHH8fSB]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-salvia.webp\"><div><h3>Dama Sálvia Casca-Grossa</h3><p><strong>Cavaleiro Errante, Toruga.</strong> A cavaleira que carrega uma bandeira branca para a batalha.</p><p><strong>Na aventura:</strong> A sala do trono pode acabar em acordo. A bandeira branca foi feita para isso.</p><p>@UUID[Actor.j4yMdgf7flD0k00L]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-tonho.webp\"><div><h3>Tonho Concha</h3><p><strong>Parça Leal, Pantalão.</strong> O cozinheiro gigante que lê contrato em voz alta.</p><p><strong>Na aventura:</strong> Lica pode ser uma das 43 pessoas da Vila Bucho, na cozinha, ao lado de Ebbra. O pedido de desculpas cabe num almoço.</p><p>@UUID[Actor.1HsvoNfDETqBz0LP]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-alfinete.webp\"><div><h3>Alfinete</h3><p><strong>Malandro, Faerie.</strong> A arrombadora que entra pelo buraco da fechadura.</p><p><strong>Na aventura:</strong> Passa por fechaduras, grades e cabos. As gaiolas (10) e o cofre (12) são o palco dela. A dívida com Odete some se a prova do sumiço aparecer.</p><p>@UUID[Actor.KxmfxiSuR9YVc4k6]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-esporadica.webp\"><div><h3>Esporádica</h3><p><strong>Witch, Gogomelo.</strong> A bruxinha-cogumelo que leva tudo ao pé da letra.</p><p><strong>Na aventura:</strong> O sonho das três noites é do Leviatã, que não dorme há três meses. Ela pode devolvê-lo.</p><p>@UUID[Actor.4OmfeNG6BK4u4C2C]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-guiche.webp\"><div><h3>Guichê Nove</h3><p><strong>Wizard, Sputter-Person.</strong> O caixa de banco automático que engoliu uma moeda mágica.</p><p><strong>Na aventura:</strong> Metal + Story faz cabos e alavancas contarem quem os instalou. É um caminho novo para a verdade sobre Izzek.</p><p>@UUID[Actor.0IRVYKXzftU8HYpl]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-vesper.webp\"><div><h3>Vésper Crina-de-Breu</h3><p><strong>Unicorn, Unicorn.</strong> A unicórnio veterana que está cansada de ser chamada de fofa.</p><p><strong>Na aventura:</strong> Pergunta pelos bichos engaiolados: a resposta está nas gaiolas (10). Conversa com Gary e May. A barriga conta como terreno alagado, se você quiser dar o bônus de pântano.</p><p>@UUID[Actor.2mfNBtGBOia7BDyu]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-casimiro.webp\"><div><h3>Casimiro Pinça-d’Ouro</h3><p><strong>Tycoon, Krabrak.</strong> O ex-rei das pérolas, falido de tudo menos da pose.</p><p><strong>Na aventura:</strong> A remessa de pérolas pode estar no cofre (12) ou enfeitando a Vila Bucho. Ficar com elas ou deixá-las é a pergunta da sessão.</p><p>@UUID[Actor.VhKFH8xPt0yefK3t]{Abrir a ficha}</p></div></div></div></div>",
+      "content": "<div class=\"letras-miudas\"><p>Dez fichas de nível 1, uma por Classe, sem repetir Povo, Terra Natal nem história. Todas têm um motivo para aceitar o contrato e três vínculos com as outras. Vale o vínculo de quem estiver na mesa; os outros se ignoram.</p><p><strong>Antes de jogar:</strong> depois da escolha, dê a cada jogador a permissão de Dono na ficha. Esta página é só sua: ela diz onde cada história encosta na aventura.</p><div class=\"bsa-cards\"><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-novelo.webp\"><div><h3>Seu Novelo Sem-Fim</h3><p><strong>Bardo, Spithra.</strong> O contador de histórias que nunca chegou a um final.</p><p><strong>Na aventura:</strong> Quer o final da história. Deixe que a mesa o ajude a narrar o epílogo: é o primeiro final que ele consegue contar.</p><p>@UUID[Actor.w6ABRJAOXh8FColp]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-tibia.webp\"><div><h3>Tíbia</h3><p><strong>Masmorreiro, Esqueleto.</strong> A exploradora que já morreu numa masmorra e voltou ao trabalho na segunda-feira.</p><p><strong>Na aventura:</strong> O crachá azul é da FCS. Se quiser usar, Odete ou Nivaldo reconhecem o modelo antigo: ela trabalhava lá. O cargo e o motivo ficam com você e com quem joga.</p><p>@UUID[Actor.BbxPqyCBQSlhbL2A]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-filomeno.webp\"><div><h3>T. Filomeno Trevo</h3><p><strong>Gnomo, Gnomo.</strong> O gnomo que apresenta bichos solitários uns aos outros.</p><p><strong>Na aventura:</strong> O Censo dos Últimos é o espelho do Leviatã, que passou a vida achando que era o único. Dê a ele a cena de dizer que não é.</p><p>@UUID[Actor.oNrlONmYKKHH8fSB]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-salvia.webp\"><div><h3>Dama Sálvia Casca-Grossa</h3><p><strong>Cavaleiro Errante, Toruga.</strong> A cavaleira que carrega uma bandeira branca para a batalha.</p><p><strong>Na aventura:</strong> A sala do trono pode acabar em acordo. A bandeira branca foi feita para isso.</p><p>@UUID[Actor.j4yMdgf7flD0k00L]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-tonho.webp\"><div><h3>Tonho Concha</h3><p><strong>Parça Leal, Pantalão.</strong> O cozinheiro gigante que lê contrato em voz alta.</p><p><strong>Na aventura:</strong> Lica pode ser uma das 43 pessoas da Vila Bucho, na cozinha, ao lado de Ebbra. O pedido de desculpas cabe num almoço.</p><p>@UUID[Actor.1HsvoNfDETqBz0LP]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-alfinete.webp\"><div><h3>Alfinete</h3><p><strong>Malandro, Faerie.</strong> A arrombadora que entra pelo buraco da fechadura.</p><p><strong>Na aventura:</strong> Passa por fechaduras, grades e cabos. As gaiolas (10) e o cofre (12) são o palco dela. A dívida com Odete some se a prova do sumiço aparecer.</p><p>@UUID[Actor.KxmfxiSuR9YVc4k6]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-esporadica.webp\"><div><h3>Esporádica</h3><p><strong>Witch, Gogomelo.</strong> A bruxinha-cogumelo que leva tudo ao pé da letra.</p><p><strong>Na aventura:</strong> O sonho das três noites é do Leviatã, que não dorme há três meses. Ela pode devolvê-lo.</p><p>@UUID[Actor.4OmfeNG6BK4u4C2C]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-guiche.webp\"><div><h3>Guichê Nove</h3><p><strong>Wizard, Sputter-Person.</strong> O caixa de banco automático que engoliu uma moeda mágica.</p><p><strong>Na aventura:</strong> Metal + Story faz cabos e alavancas contarem quem os instalou. É um caminho novo para a verdade sobre Izzek.</p><p>@UUID[Actor.0IRVYKXzftU8HYpl]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-cubiculo.webp\"><div><h3>Cubículo Cintilante</h3><p><strong>Unicorn, Gosma Gelatinosa.</strong> O cubo gelatinoso que engoliu um chifre e tem certeza de que é um unicórnio.</p><p><strong>Na aventura:</strong> Os mucilascos da geleia (11) podem tratá-lo como parente. Ele jura que nunca os viu. O espelho encomendado pode estar na Vila Bucho: o que ele vê ali, e o que os amigos dizem que veem, é a cena dele. <strong>Adaptação:</strong> pela regra, Unicorn é Classe e Povo ao mesmo tempo. Aqui a Classe é Unicorn e o Povo é Gosma Gelatinosa, com os Benefícios de gosma no lugar dos de unicórnio. Ele entende a Língua do Povo, mas não fala.</p><p>@UUID[Actor.F0HJiOzFjSozKdRL]{Abrir a ficha}</p></div></div><div class=\"bsa-card\"><img src=\"modules/letras-miudas-eem/assets/retratos/pj-casimiro.webp\"><div><h3>Casimiro Pinça-d’Ouro</h3><p><strong>Tycoon, Krabrak.</strong> O ex-rei das pérolas, falido de tudo menos da pose.</p><p><strong>Na aventura:</strong> A remessa de pérolas pode estar no cofre (12) ou enfeitando a Vila Bucho. Ficar com elas ou deixá-las é a pergunta da sessão.</p><p>@UUID[Actor.VhKFH8xPt0yefK3t]{Abrir a ficha}</p></div></div></div></div>",
       "markdown": ""
      },
      "image": {},

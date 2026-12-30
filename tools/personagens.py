@@ -109,15 +109,16 @@ dict(k='guiche',nome='Guichê Nove',pron='ele/dele',classe='wizard',povo='sputte
  na={'starting-rune-words':'<strong>Palavras de Guichê:</strong> Metal (Metal) e Story (História). <em>Exemplo:</em> as duas juntas fazem uma moeda, uma chave ou uma âncora contar por onde passou.','origin-relic':'<strong>A Relíquia:</strong> a moeda emperrada na gaveta. Ela dá a palavra Light (Luz), que pode ser usada duas vezes por sessão. <em>Exemplo:</em> Light + Metal faz qualquer panela virar farol.','wizard-familiar':'<strong>Quem é:</strong> Recibo, um filhote de Dorgon que come papel e soluça faíscas.'},
  eq=[('Livro-Caixa','Livro-caixa de gentilezas','Registra favores feitos e recebidos.'),('Óculos e Bigode Falso','Disfarce de “pessoa comum”','Óculos e bigode. Ele acha infalível.'),('Revista em Quadrinhos [valiosa]','Homem-Cofre nº 1 [valiosa]',''),('Papel e Caneta','Bobina de recibo e caneta com correntinha',''),('Abridor de Latas','Kit de primeiros socorros','É um abridor de latas.'),('Muda de Roupas Finas','Colete e gravata-borboleta de gala',''),('Espelho','Retrovisor de cliente','')],moedas=1,materiais=4,
  tesouro=('Senha 211.409','O papelzinho do próximo cliente. Nunca foi chamado.'),cor='#b8902f'),
-dict(k='vesper',nome='Vésper Crina-de-Breu',pron='ela/dela',classe='unicorn',povo='unicorn',tam='big',terra='thalatos',at=(0,2,-1,1),aj=('intimidate','tinker','perception','sneak'),bonus='mettle',pen='tinker',ben=('fast','bulky-build'),pec='all-hooves',esc=('hair-dark','terrain-swamps'),prof=('Correr','Conhecimento Arcano'),
- resumo='A unicórnio veterana que está cansada de ser chamada de fofa',
- bio='Guardei um brejo por duzentos anos. Ninguém faz canção sobre brejo. Um dia ele secou, e eu saí para achar quem puxou a tampa.',
- aliado='Coaxo, um velho sapo-barqueiro que me chama de “menina”.',rival='Dom Chifrônio, fabricante de cabos de bengala. Adivinhe do quê.',
- contrato='Um dos navios levava bichos engaiolados. Perguntei por eles no porto. Ninguém tinha pensado em perguntar.',
- ideal='Salvar alguém indefeso do perigo.',defeito='Julgar alguém precipitadamente.',missao='Achar quem secou o meu brejo e fazê-lo devolver a água, balde por balde.',
- jeito='Seca, irônica, de poucas palavras. Relincha de desgosto. Flores nascem onde ela pisa, e ela finge que não viu.',fala='“Se alguém disser ‘arco-íris’, vai a pé.”',mesa='Força e proteção. Corre, arromba e cura todo mundo com flores. Pode queimar Coragem para bater mais forte. Sem mãos: peça ajuda para maçanetas.',
- lacuna='________ não faria mal a uma mosca. Alguém precisa fazer isso por ele, então faço eu.',
- eq=[],tesouro=('Frasco com a última água do brejo','Pendurado no pescoço por uma tira de couro. Ela não bebe, por mais que tenha sede.'),cor='#4a4e78'),
+dict(k='cubiculo',nome='Cubículo Cintilante',pron='ele/dele',classe='unicorn',povo='gelatinous-goos',tam='medium',terra='thalatos',terra_livre=True,at=(0,2,-1,1),aj=('intimidate','tinker','charm','sneak'),bonus='perception',pen='tinker',ben=('gem-sniffing-gelatinous-goos','jelly-body-gelatinous-goos'),pec='language-barrier-gelatinous-goos',esc=('hair-neon','terrain-swamps'),prof=('Correr','Conhecimento Arcano'),
+ resumo='O cubo gelatinoso que engoliu um chifre e tem certeza de que é um unicórnio',
+ bio='Eu morava no canto de uma masmorra e engoli um aventureiro que levava um chifre na mochila. O aventureiro eu devolvi. O chifre ficou. Desde então, sei quem eu sou.',
+ aliado='Bartô, o aventureiro devolvido. Manda cartões no meu aniversário e a conta da lavanderia.',rival='Dom Chifrônio, fabricante de cabos de bengala, que jura ser o dono legítimo do chifre.',
+ contrato='Encomendei um espelho de corpo inteiro, e ele estava num desses navios. Nunca vi um unicórnio de perto.',
+ ideal='Encorajar alguém a seguir seus sonhos.',defeito='Recusar pagamento por um trabalho bem feito.',missao='Chegar a Thalatos, a terra dos unicórnios, e ser recebido como um filho que volta para casa.',
+ jeito='Digno, elegante e cheio de coisas boiando. Não fala a Língua do Povo: borbulha, relincha e gesticula com um esfregão que usa de crina. Magoa-se com a palavra “gosma”.',fala='“Blop, blop, HIIIN.” (Tradução: “Suba, nobre viajante.”)',mesa='Força e resgate. Carregue um aliado em cima (ou dentro), queime Coragem para agir duas vezes numa rodada, cure todos com flores e passe por qualquer fresta.',
+ lacuna='________ perguntou, na frente de todo mundo, onde estavam as minhas patas. Estou trabalhando no perdão.',
+ na={'item-restrictions':'<strong>No caso dele:</strong> armas afundam no corpo e viram decoração. Sela e barda servem.','mount':'<strong>No caso dele:</strong> o passageiro vai na sela, em cima. Quem escorrega vai dentro, prendendo a respiração.','swifthoof':'<strong>No caso dele:</strong> não há cascos. Ele quica, e faz questão de chamar de galope.','hair-neon':'<strong>No caso dele:</strong> a crina é um esfregão de sete cores, usado com muito orgulho.','healing-flowers':'<strong>No caso dele:</strong> as flores brotam da poça que ele deixa por onde passa.'},
+ eq=[],tesouro=('O chifre','Flutua bem no alto do cubo, apontado para a frente. Moram ali também uma meia, uma xícara e um peixe de brinquedo.'),cor='#4a4e78'),
 dict(k='casimiro',nome='Casimiro Pinça-d’Ouro',pron='ele/dele',classe='tycoon',povo='krabrak',tam='big',terra='scalawag-strand',at=(2,0,-1,1),aj=('inspire','wilderness','vitality','trickery'),bonus='intimidate',pen='nimbleness',ben=('sturdy-shell','crushing-pincers'),pec='tasty',esc=('career-magnate','wardrobe-formal'),prof=('Conhecimento Oceânico','Navegar'),
  resumo='O ex-rei das pérolas, falido de tudo menos da pose',
  bio='Comecei vendendo areia na praia. Acabei dono de metade das pérolas da Costa. Então assinei uma sociedade sem ler a página quarenta. Hoje sou dono deste terno.',
@@ -137,17 +138,17 @@ VINC=[('novelo','Tíbia é a única que já ouviu uma história minha inteira. E
 ('tibia','Filomeno me desenterrou achando que eu era uma raiz rara. Ficou um pouco decepcionado.','filomeno','Desenterrei Tíbia por engano. Ela saiu correndo com minha pá e nunca a devolveu.'),
 ('tibia','Casimiro pagou minha última expedição com um cheque. O cheque está emoldurado. Não serve para mais nada.','casimiro','Financiei uma expedição de Tíbia. Ela não achou tesouro, mas me mandou um cartão-postal lindo.'),
 ('filomeno','Ensinei Esporádica a ler. Ela agora corrige as placas das estradas.','esporadica','Filomeno me ensinou a ler. Ele é o melhor substrato que já conheci. Isso é um elogio.'),
-('filomeno','Discuto com Vésper há cem anos sobre quem cuida melhor da natureza. É a melhor parte do meu século.','vesper','Filomeno fala demais, pergunta demais e tem razão demais. Eu mordo quem disser que gosto dele.'),
+('filomeno','Registrei Cubículo no censo como “unicórnio, com observações”. Ele me pediu para apagar as observações.','cubiculo','Filomeno me pôs no censo como unicórnio. É o documento mais importante que já engoli.'),
 ('salvia','Minhas mãos só param de tremer quando tomo a sopa do Tonho. Ele acha que é o tempero.','tonho','Dama Sálvia tem mais coragem no casco do que eu no corpo todo. Ela não acredita, então repito.'),
-('salvia','Perguntei a Vésper, com toda a educação, se podia montá-la. Ainda estamos trabalhando no assunto.','vesper','Dama Sálvia foi a única que pediu licença. A resposta foi não. Mas foi um não respeitoso.'),
+('salvia','Perguntei a Cubículo, com toda a educação, se podia montá-lo. Ele borbulhou de alegria. Levei três dias para secar.','cubiculo','Dama Sálvia foi a primeira a pedir licença para me montar. Afundou até a cintura e agradeceu.'),
 ('salvia','Fui mediadora na greve dos mergulhadores do Casimiro. Ele perdeu e me agradeceu.','casimiro','Dama Sálvia me fez perder uma greve. Foi o melhor conselho de negócios que já recebi.'),
 ('tonho','Alfinete rouba açúcar da minha cozinha toda noite. Deixo o pote aberto, para ela não se machucar com a tampa.','alfinete','Roubo açúcar do Tonho há meses e ele nem desconfia. Coitado, tão distraído.'),
 ('tonho','Leio todo papel que põem na frente do Guichê Nove. No último, ele quase vendeu os próprios joelhos.','guiche','Tonho Concha lê contratos para mim. Eu calculo a gorjeta dele. É uma sociedade equilibrada.'),
 ('alfinete','Testo as poções da Esporádica. Já fui azul, já fui duas e já fui muito educada. Essa última foi horrível.','esporadica','Alfinete bebe tudo o que eu preparo. O índice de sobrevivência dela é de cem por cento, até agora.'),
 ('esporadica','Guichê Nove entende o que as palavras dizem, em vez do que as pessoas querem dizer. É um alívio.','guiche','Esporádica e eu passamos uma tarde tentando entender a expressão “tempo é dinheiro”. O câmbio não fecha.'),
-('vesper','Já julguei o Casimiro. Estou esperando ele provar que errei. Sem pressa, tenho séculos.','casimiro','Vésper me olha como se eu fosse um cabo de bengala. Vou conquistá-la. Todo mundo tem um preço, ou um torrão de açúcar.')]
+('cubiculo','Casimiro assinou meu certificado de unicórnio legítimo. Um cavalheiro.','casimiro','Vendi a Cubículo um certificado de unicórnio legítimo. Ele o emoldurou por dentro. Tentei devolver o dinheiro e ele não aceitou.')]
 # na ficha, o Povo aparece no singular
-SING={'Esqueletos':'Esqueleto','Gnomos':'Gnomo','Torugas':'Toruga','Pantalões':'Pantalão','Gogomelos':'Gogomelo','Unicorns':'Unicorn'}
+SING={'Gosmas Gelatinosas':'Gosma Gelatinosa','Esqueletos':'Esqueleto','Gnomos':'Gnomo','Torugas':'Toruga','Pantalões':'Pantalão','Gogomelos':'Gogomelo','Unicorns':'Unicorn'}
 def montar(gid,ST,MOD,token,folder,html):
     d=json.load(open(f'{PAT}/data/criacao.json')); I=json.load(open(f'{PAT}/data/dev-itens.json')); out=[]
     ic=lambda n,sis:f'modules/eem-traducao-ptbr/assets/icones/{n}.svg' if sis else f'modules/eem-patreon/assets/icones/{n}.svg'
@@ -157,7 +158,7 @@ def montar(gid,ST,MOD,token,folder,html):
     for n,p in enumerate(PJ):
         c=next(x for x in d['classes'] if x['id']==p['classe']); pv=next(x for x in d['povos'] if x['id']==p['povo']); t=next(x for x in d['terras'] if x['id']==p['terra'])
         assert p['tam'] in pv['tamanho'] and p['bonus'] in pv['pericias']['bonus'] and p['pen'] in pv['pericias']['penalidade'],p['k']
-        assert not pv['terras_natais'] or t['nome'].lower() in [x.lower() for x in pv['terras_natais']],p['k']
+        assert p.get('terra_livre') or not pv['terras_natais'] or t['nome'].lower() in [x.lower() for x in pv['terras_natais']],p['k']
         assert len(p['prof'])==2 and set(p['prof'])<=set(t['proficiencias']),(p['k'],t['proficiencias'])
         at=dict(zip(('vim','vigor','knack','knowhow'),p['at'])); assert sorted(p['at'])==[-1,0,1,2]
         base={s:at[a] for a,ss in AT.items() for s in ss}; sk=dict(base)
