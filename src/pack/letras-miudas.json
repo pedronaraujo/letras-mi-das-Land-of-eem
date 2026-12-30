@@ -23,7 +23,7 @@
      "value": 20
     },
     "defense": -1,
-    "description": "<p><em>Gerente regional da Barriga S.A.</em></p><ul>\n<li><strong>Transmogrificar.</strong> Uma vez a cada 2 rodadas, o alvo faz um Teste de Vitalidade. Em 1–2, é transformado e recebe uma Maldição. Em 3–5, fica transformado por 1d4 rodadas. Em 6–8, fica Atordoado. Em 9–11, nada acontece. Em 12+, fica imune até o fim do Conflito.</li>\n<li><strong>No que a vítima vira (1d6):</strong> 1 mosca, 2 salamandra, 3 sapo, 4 rato, 5 cebola, 6 planta em vaso.</li>\n<li><strong>Distorção Esquisita.</strong> Uma vez por rodada, dobra, torce ou abre o chão numa área de até 1,80 m. O normal é terreno natural; aqui, a carne do Leviatã conta.</li>\n<li><strong>Sortilegista.</strong> Pode atacar com magia à distância e fazer truques pequenos à vontade.</li>\n<li><strong>Jeito:</strong> evita briga aberta. Engana, atrapalha e tira do caminho quem parece mais forte. Pode distorcer um acordo já feito. O melhor jeito de convencê-lo é fazê-lo rir.</li>\n<li><strong>Derrotado:</strong> finge que tudo foi piada e oferece presentes.</li>\n</ul>",
+    "description": "<p><em>Gerente regional da Barriga S.A.</em></p><h3>Habilidades</h3><p><strong class=\"ability\">Transmogrificar</strong> Uma vez a cada 2 rodadas, o alvo faz um Teste de Vitalidade. Em 1–2, é transformado e recebe uma Maldição. Em 3–5, fica transformado por 1d4 rodadas. Em 6–8, fica ATORDOADO. Em 9–11, nada acontece. Em 12+, fica imune até o fim do Conflito.</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td>Mosca</td></tr><tr><td><strong>2</strong></td><td>Salamandra</td></tr><tr><td><strong>3</strong></td><td>Sapo</td></tr><tr><td><strong>4</strong></td><td>Rato</td></tr><tr><td><strong>5</strong></td><td>Cebola</td></tr><tr><td><strong>6</strong></td><td>Planta em vaso</td></tr></tbody></table><p><strong class=\"ability\">Distorção Esquisita</strong> Uma vez por rodada, dobra, torce ou abre o chão numa área de até 1,80 m. O normal é terreno natural; aqui, a carne do Leviatã conta.</p><p><strong class=\"ability\">Sortilegista</strong> Pode atacar com magia à distância e fazer truques pequenos à vontade.</p><h3>Combate</h3><p>Evita briga aberta. Engana, atrapalha e tira do caminho quem parece mais forte. Pode distorcer um acordo já feito. O melhor jeito de convencê-lo é fazê-lo rir.</p><h3>Derrota</h3><p>Finge que tudo foi piada e oferece presentes.</p>",
     "dread": "1d6",
     "dreadDie": "d6",
     "dreadMod": 0,
@@ -111,7 +111,7 @@
      "value": 7
     },
     "defense": -1,
-    "description": "<p><em>Supervisora de turno.</em> Luta até Izzek ficar com metade da Coragem.</p><ul>\n<li><strong>Chicotada.</strong> Uma vez por rodada, em Curta ou Média distância. Em 1–5, causa 1 de Pavor. Em 6–8, o alvo só contra-ataca se estiver em Curta. Em 9–11, derruba o que segura. Em 12+, perde o item para o masmorreiro.</li>\n<li><strong>Demolições (só Shanda).</strong> Uma vez a cada 3 rodadas, joga uma granada em Média ou Longa distância. O alvo e quem estiver colado nele fazem Teste de Agilidade: em 1–2, sofrem o dobro do Pavor; em 3–5, o Pavor normal; em 6–8, metade; em 9+, nada.</li>\n<li><strong>Subordinado (só Shanda).</strong> Um Ataque contra ela pode ir para um capanga ao lado.</li>\n<li><strong>Jeito:</strong> querem dinheiro, fama e salário em dia. Aceitam suborno e não morrem por patrão nenhum.</li>\n</ul>",
+    "description": "<p><em>Supervisora de turno.</em> Luta até Izzek ficar com metade da Coragem.</p><h3>Habilidades</h3><p><strong class=\"ability\">Chicotada</strong> Uma vez por rodada, em Curta ou Média distância. Em 1–5, causa 1 de Pavor. Em 6–8, o alvo só contra-ataca se estiver em Curta. Em 9–11, derruba o que segura. Em 12+, perde o item para o masmorreiro.</p><p><strong class=\"ability\">Demolições</strong> Uma vez a cada 3 rodadas, joga uma granada em Média ou Longa distância. O alvo e quem estiver colado nele fazem Teste de Agilidade: em 1–2, sofrem o dobro do Pavor; em 3–5, o Pavor normal; em 6–8, metade; em 9+, nada.</p><p><strong class=\"ability\">Subordinado</strong> Um Ataque contra ela pode ir para um capanga ao lado.</p><h3>Combate</h3><p>Querem dinheiro, fama e salário em dia. Aceitam suborno e não morrem por patrão nenhum.</p>",
     "dread": "1d8",
     "dreadDie": "d8",
     "dreadMod": 0,
@@ -198,7 +198,7 @@
      "value": 1
     },
     "defense": -1,
-    "description": "<p>Não recebe há dois meses. Larga as armas com facilidade. Não usa Demolições nem Subordinado.</p><ul>\n<li><strong>Chicotada.</strong> Uma vez por rodada, em Curta ou Média distância. Em 1–5, causa 1 de Pavor. Em 6–8, o alvo só contra-ataca se estiver em Curta. Em 9–11, derruba o que segura. Em 12+, perde o item para o masmorreiro.</li>\n<li><strong>Demolições (só Shanda).</strong> Uma vez a cada 3 rodadas, joga uma granada em Média ou Longa distância. O alvo e quem estiver colado nele fazem Teste de Agilidade: em 1–2, sofrem o dobro do Pavor; em 3–5, o Pavor normal; em 6–8, metade; em 9+, nada.</li>\n<li><strong>Subordinado (só Shanda).</strong> Um Ataque contra ela pode ir para um capanga ao lado.</li>\n<li><strong>Jeito:</strong> querem dinheiro, fama e salário em dia. Aceitam suborno e não morrem por patrão nenhum.</li>\n</ul>",
+    "description": "<p>Não recebe há dois meses. Larga as armas com facilidade. Não usa Demolições nem Subordinado.</p><h3>Habilidades</h3><p><strong class=\"ability\">Chicotada</strong> Uma vez por rodada, em Curta ou Média distância. Em 1–5, causa 1 de Pavor. Em 6–8, o alvo só contra-ataca se estiver em Curta. Em 9–11, derruba o que segura. Em 12+, perde o item para o masmorreiro.</p><h3>Combate</h3><p>Querem dinheiro, fama e salário em dia. Aceitam suborno e não morrem por patrão nenhum.</p>",
     "dread": "1d8",
     "dreadDie": "d8",
     "dreadMod": 0,
@@ -284,7 +284,7 @@
      "value": 1
     },
     "defense": -1,
-    "description": "<p>Guarda das gaiolas (sala 10). Teste de Charme, Inspirar ou Trapaça 6+ basta para que largue o posto.</p><ul>\n<li><strong>Chicotada.</strong> Uma vez por rodada, em Curta ou Média distância. Em 1–5, causa 1 de Pavor. Em 6–8, o alvo só contra-ataca se estiver em Curta. Em 9–11, derruba o que segura. Em 12+, perde o item para o masmorreiro.</li>\n<li><strong>Demolições (só Shanda).</strong> Uma vez a cada 3 rodadas, joga uma granada em Média ou Longa distância. O alvo e quem estiver colado nele fazem Teste de Agilidade: em 1–2, sofrem o dobro do Pavor; em 3–5, o Pavor normal; em 6–8, metade; em 9+, nada.</li>\n<li><strong>Subordinado (só Shanda).</strong> Um Ataque contra ela pode ir para um capanga ao lado.</li>\n<li><strong>Jeito:</strong> querem dinheiro, fama e salário em dia. Aceitam suborno e não morrem por patrão nenhum.</li>\n</ul>",
+    "description": "<p>Guarda das gaiolas (sala 10). Teste de Charme, Inspirar ou Trapaça 6+ basta para que largue o posto.</p><h3>Habilidades</h3><p><strong class=\"ability\">Chicotada</strong> Uma vez por rodada, em Curta ou Média distância. Em 1–5, causa 1 de Pavor. Em 6–8, o alvo só contra-ataca se estiver em Curta. Em 9–11, derruba o que segura. Em 12+, perde o item para o masmorreiro.</p><h3>Combate</h3><p>Querem dinheiro, fama e salário em dia. Aceitam suborno e não morrem por patrão nenhum.</p>",
     "dread": "1d8",
     "dreadDie": "d8",
     "dreadMod": 0,
@@ -370,7 +370,7 @@
      "value": 1
     },
     "defense": -1,
-    "description": "<p>Guarda das gaiolas (sala 10). Teste de Charme, Inspirar ou Trapaça 6+ basta para que largue o posto.</p><ul>\n<li><strong>Chicotada.</strong> Uma vez por rodada, em Curta ou Média distância. Em 1–5, causa 1 de Pavor. Em 6–8, o alvo só contra-ataca se estiver em Curta. Em 9–11, derruba o que segura. Em 12+, perde o item para o masmorreiro.</li>\n<li><strong>Demolições (só Shanda).</strong> Uma vez a cada 3 rodadas, joga uma granada em Média ou Longa distância. O alvo e quem estiver colado nele fazem Teste de Agilidade: em 1–2, sofrem o dobro do Pavor; em 3–5, o Pavor normal; em 6–8, metade; em 9+, nada.</li>\n<li><strong>Subordinado (só Shanda).</strong> Um Ataque contra ela pode ir para um capanga ao lado.</li>\n<li><strong>Jeito:</strong> querem dinheiro, fama e salário em dia. Aceitam suborno e não morrem por patrão nenhum.</li>\n</ul>",
+    "description": "<p>Guarda das gaiolas (sala 10). Teste de Charme, Inspirar ou Trapaça 6+ basta para que largue o posto.</p><h3>Habilidades</h3><p><strong class=\"ability\">Chicotada</strong> Uma vez por rodada, em Curta ou Média distância. Em 1–5, causa 1 de Pavor. Em 6–8, o alvo só contra-ataca se estiver em Curta. Em 9–11, derruba o que segura. Em 12+, perde o item para o masmorreiro.</p><h3>Combate</h3><p>Querem dinheiro, fama e salário em dia. Aceitam suborno e não morrem por patrão nenhum.</p>",
     "dread": "1d8",
     "dreadDie": "d8",
     "dreadMod": 0,
@@ -456,7 +456,7 @@
      "value": 9
     },
     "defense": 0,
-    "description": "<ul>\n<li><strong>Mandíbula de Ferro.</strong> O Pavor ignora Bloqueio. Em Acerto 9+, quebra a armadura, o escudo ou a arma do alvo.</li>\n<li><strong>Focinho.</strong> Um Ataque direto ali, com Desvantagem, deixa o tubarão Paralisado.</li>\n<li><strong>Craca.</strong> Comanda a mente do hospedeiro, que só quer comer. Explode ao tocar em ouro ou se for arrancada com um Teste de Potência 9+ (novo).</li>\n<li><strong>Craca solta.</strong> Se o tubarão cair com ela viva, ela salta em alguém: Ataque +1, 1d4 de Pavor. Em 9+, gruda na cabeça. O alvo faz um Teste de Brio; se falhar, a craca controla suas ações. Ele repete o Teste a cada rodada e se livra com 9+, ao sofrer 10 de Pavor ou quando a craca sai.</li>\n<li><strong>Jeito:</strong> morde primeiro quem brilha ou se debate. Com cheiro de sangue, não recua. Livre da craca, pode ser domado uma vez.</li>\n</ul>",
+    "description": "<h3>Habilidades</h3><p><strong class=\"ability\">Mandíbula de Ferro</strong> O Pavor ignora Bloqueio. Em Acerto 9+, quebra a armadura, o escudo ou a arma do alvo.</p><p><strong class=\"ability\">Craca</strong> Comanda a mente do hospedeiro, que só quer comer. Explode ao tocar em ouro ou se for arrancada com um Teste de Potência 9+ (novo).</p><p><strong class=\"ability\">Craca solta</strong> Se o tubarão cair com ela viva, ela salta em alguém: Ataque +1, 1d4 de Pavor. Em 9+, gruda na cabeça. O alvo faz um Teste de Brio; se falhar, a craca controla suas ações. Ele repete o Teste a cada rodada e se livra com 9+, ao sofrer 10 de Pavor ou quando a craca sai.</p><h3>Vulnerabilidades</h3><p><strong>Focinho.</strong> Um Ataque direto ali, com Desvantagem, deixa o tubarão PARALISADO.</p><h3>Combate</h3><p>Morde primeiro quem brilha ou se debate. Com cheiro de sangue, não recua. Livre da craca, pode ser domado uma vez.</p>",
     "dread": "1d10",
     "dreadDie": "d10",
     "dreadMod": 0,
@@ -543,7 +543,7 @@
      "value": 0
     },
     "defense": 0,
-    "description": "<ul>\n<li><strong>Mandíbula de Ferro.</strong> O Pavor ignora Bloqueio. Em Acerto 9+, quebra a armadura, o escudo ou a arma do alvo.</li>\n<li><strong>Focinho.</strong> Um Ataque direto ali, com Desvantagem, deixa o tubarão Paralisado.</li>\n<li><strong>Craca.</strong> Comanda a mente do hospedeiro, que só quer comer. Explode ao tocar em ouro ou se for arrancada com um Teste de Potência 9+ (novo).</li>\n<li><strong>Craca solta.</strong> Se o tubarão cair com ela viva, ela salta em alguém: Ataque +1, 1d4 de Pavor. Em 9+, gruda na cabeça. O alvo faz um Teste de Brio; se falhar, a craca controla suas ações. Ele repete o Teste a cada rodada e se livra com 9+, ao sofrer 10 de Pavor ou quando a craca sai.</li>\n<li><strong>Jeito:</strong> morde primeiro quem brilha ou se debate. Com cheiro de sangue, não recua. Livre da craca, pode ser domado uma vez.</li>\n</ul>",
+    "description": "<h3>Habilidades</h3><p><strong class=\"ability\">Craca</strong> Comanda a mente do hospedeiro, que só quer comer. Explode ao tocar em ouro ou se for arrancada com um Teste de Potência 9+ (novo).</p><p><strong class=\"ability\">Craca solta</strong> Se o tubarão cair com ela viva, ela salta em alguém: Ataque +1, 1d4 de Pavor. Em 9+, gruda na cabeça. O alvo faz um Teste de Brio; se falhar, a craca controla suas ações. Ele repete o Teste a cada rodada e se livra com 9+, ao sofrer 10 de Pavor ou quando a craca sai.</p>",
     "dread": "1d4",
     "dreadDie": "d4",
     "dreadMod": 0,
@@ -630,7 +630,7 @@
      "value": 1
     },
     "defense": -1,
-    "description": "<ul>\n<li><strong>Atrair.</strong> Quem estiver até Longa distância faz um Teste de Brio para não ir olhar a água.</li>\n<li><strong>Agarrar.</strong> Em Acerto 9+, o alvo fica Enredado e é puxado para a água. Dentro dela, fica Engolfado.</li>\n<li><strong>Fraquezas.</strong> Em terra, sofrem +2 de Defesa. Armas de aço frio ou feitura estelar causam +2 de Pavor neles.</li>\n<li><strong>Jeito:</strong> paranoicos, solenes e covardes. Concordam em voz alta uns com os outros. Odeiam música chiclete. Recuam se o ataque falha e entregam tesouro para salvar a pele.</li>\n</ul>",
+    "description": "<h3>Habilidades</h3><p><strong class=\"ability\">Atrair</strong> Quem estiver até Longa distância faz um Teste de Brio para não ir olhar a água.</p><p><strong class=\"ability\">Agarrar</strong> Em Acerto 9+, o alvo fica ENREDADO e é puxado para a água. Dentro dela, fica ENGOLFADO.</p><h3>Vulnerabilidades</h3><p>Em terra, sofrem +2 de Defesa. Armas de aço frio ou feitura estelar causam +2 de Pavor neles.</p><h3>Combate</h3><p>Paranoicos, solenes e covardes. Concordam em voz alta uns com os outros. Odeiam música chiclete. Recuam se o ataque falha e entregam tesouro para salvar a pele.</p>",
     "dread": "1d6",
     "dreadDie": "d6",
     "dreadMod": 0,
@@ -717,7 +717,7 @@
      "value": 0
     },
     "defense": 0,
-    "description": "<ul>\n<li><strong>Rastejantes.</strong> Não negociam, não podem ser domados nem atacados do jeito normal. São um perigo do ambiente e pedem soluções criativas.</li>\n<li><strong>Toxina Gomosa.</strong> Depois do primeiro Acerto, o dado de Pavor sobe um passo a cada novo Acerto no mesmo alvo, até 1d12. Em Acerto Crítico, o alvo fica Enfraquecido.</li>\n<li><strong>Fraquezas.</strong> Adoram sal. Explodem com pimenta.</li>\n</ul>",
+    "description": "<h3>Habilidades</h3><p><strong class=\"ability\">Rastejantes</strong> Não negociam, não podem ser domados nem atacados do jeito normal. São um perigo do ambiente e pedem soluções criativas.</p><p><strong class=\"ability\">Toxina Gomosa</strong> Depois do primeiro Acerto, o dado de Pavor sobe um passo a cada novo Acerto no mesmo alvo, até 1d12. Em Acerto Crítico, o alvo fica ENFRAQUECIDO.</p><h3>Vulnerabilidades</h3><p>Adoram sal. Explodem com pimenta.</p>",
     "dread": "1d6",
     "dreadDie": "d6",
     "dreadMod": 0,
@@ -803,7 +803,7 @@
      "value": 1
     },
     "defense": 0,
-    "description": "<ul>\n<li><strong>Emboscada.</strong> Na primeira rodada, o Combate vem antes de Negociar, Improvisar e Fugir.</li>\n<li><strong>Arqueiros escondidos.</strong> Um dos quatro atira escondido. Só pode ser atacado por quem o achar com um Teste de Percepção.</li>\n<li><strong>Jeito:</strong> querem coisas brilhantes, odeiam arrogância e gente se achando esperta. Quando metade cai, fazem Teste de Brio. Se vencem, roubam em vez de matar.</li>\n</ul>",
+    "description": "<h3>Habilidades</h3><p><strong class=\"ability\">Emboscada</strong> Na primeira rodada, o Combate vem antes de Negociar, Improvisar e Fugir.</p><p><strong class=\"ability\">Arqueiros escondidos</strong> Um dos quatro atira escondido. Só pode ser atacado por quem o achar com um Teste de Percepção.</p><h3>Combate</h3><p>Querem coisas brilhantes, odeiam arrogância e gente se achando esperta. Quando metade cai, fazem Teste de Brio. Se vencem, roubam em vez de matar.</p>",
     "dread": "1d6",
     "dreadDie": "d6",
     "dreadMod": 0,
@@ -890,7 +890,7 @@
      "value": 6
     },
     "defense": -1,
-    "description": "<ul>\n<li><strong>Goliotada.</strong> Abrem a luta com uma chuva nojenta. Todos fazem Teste de Agilidade; em 5–, ficam Cegos.</li>\n<li><strong>Bico Serrilhado.</strong> Em Acerto 9+, o alvo fica Enredado no bico.</li>\n<li><strong>Ataque Planado.</strong> Uma vez a cada 3 rodadas, mergulha, ataca até Longa distância e volta para o alto. Só armas à distância contra-atacam.</li>\n<li><strong>Grasnado.</strong> Uma vez por Combate, chama mais 1d6 goliotas. Para uma one-shot, chame só uma.</li>\n<li><strong>Voadoras.</strong> Movem duas faixas por vez. Quem atira nelas tem +1 de Ataque.</li>\n<li><strong>Fraquezas.</strong> Não caçam o que não veem, ouvem e cheiram mal, e trocam qualquer presa por Macarrão do Nork.</li>\n</ul>",
+    "description": "<h3>Habilidades</h3><p><strong class=\"ability\">Goliotada</strong> Abrem a luta com uma chuva nojenta. Todos fazem Teste de Agilidade; em 5–, ficam CEGOS.</p><p><strong class=\"ability\">Bico Serrilhado</strong> Em Acerto 9+, o alvo fica ENREDADO no bico.</p><p><strong class=\"ability\">Ataque Planado</strong> Uma vez a cada 3 rodadas, mergulha, ataca até Longa distância e volta para o alto. Só armas à distância contra-atacam.</p><p><strong class=\"ability\">Grasnado</strong> Uma vez por Combate, chama mais 1d6 goliotas. Para uma one-shot, chame só uma.</p><p><strong class=\"ability\">Voadoras</strong> Movem duas faixas por vez. Quem atira nelas tem +1 de Ataque.</p><h3>Vulnerabilidades</h3><p>Não caçam o que não veem, ouvem e cheiram mal, e trocam qualquer presa por Macarrão do Nork.</p>",
     "dread": "1d8",
     "dreadDie": "d8",
     "dreadMod": 0,
@@ -977,7 +977,7 @@
      "value": 1
     },
     "defense": -1,
-    "description": "<ul>\n<li><strong>Rápidas.</strong> Os personagens só agem antes delas com 9+ em Percepção.</li>\n<li><strong>Arco Relâmpago.</strong> Uma vez a cada 2 rodadas, ataca de perto ou de longe. Em 9+, o alvo fica Atordoado, e 1d4 pessoas coladas nele sofrem metade do Pavor.</li>\n<li><strong>Fraqueza.</strong> Se engolirem metal, cada Arco Relâmpago também causa Pavor nelas.</li>\n</ul>",
+    "description": "<h3>Habilidades</h3><p><strong class=\"ability\">Rápidas</strong> Os personagens só agem antes delas com 9+ em Percepção.</p><p><strong class=\"ability\">Arco Relâmpago</strong> Uma vez a cada 2 rodadas, ataca de perto ou de longe. Em 9+, o alvo fica ATORDOADO, e 1d4 pessoas coladas nele sofrem metade do Pavor.</p><h3>Vulnerabilidades</h3><p>Se engolirem metal, cada Arco Relâmpago também causa Pavor nelas.</p>",
     "dread": "1d8",
     "dreadDie": "d8",
     "dreadMod": 0,
@@ -1064,7 +1064,7 @@
      "value": 1
     },
     "defense": 0,
-    "description": "<ul>\n<li><strong>Guerreiros da Água.</strong> Dentro da água, +1 de Ataque e –1 de Defesa.</li>\n<li><strong>Camada de Gosma.</strong> Imunes a veneno e doença. Uma vez por Combate, em terra ou no convés, soltam um fedor: quem estiver até Média distância tem Desvantagem por 1d4 rodadas.</li>\n<li><strong>Jeito:</strong> acham que gente de terra firme devia ficar em terra firme. Curiosidade vence a desconfiança.</li>\n</ul>",
+    "description": "<h3>Habilidades</h3><p><strong class=\"ability\">Guerreiros da Água</strong> Dentro da água, +1 de Ataque e –1 de Defesa.</p><p><strong class=\"ability\">Camada de Gosma</strong> Imunes a veneno e doença. Uma vez por Combate, em terra ou no convés, soltam um fedor: quem estiver até Média distância tem Desvantagem por 1d4 rodadas.</p><h3>Combate</h3><p>Acham que gente de terra firme devia ficar em terra firme. Curiosidade vence a desconfiança.</p>",
     "dread": "1d6",
     "dreadDie": "d6",
     "dreadMod": 0,

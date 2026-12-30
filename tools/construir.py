@@ -84,9 +84,31 @@ def token(name,src,size=1,disp=-1,link=False):
 def actor(k,name,typ,fold,img,tok,system,size=1,disp=-1,link=False,so=0):
     A[k]={"_id":gid('a',k),"name":name,"type":typ,"img":img,"folder":fold['_id'],"sort":so,"system":system,"prototypeToken":token(name.split(' (')[0],tok,size,disp,link),"items":[],"effects":[],"ownership":{"default":0},"flags":{},"_stats":ST}
 CO={'goon':-2,'bruiser':0,'champion':2,'':0}
+inl=lambda t: re.sub(r'^<p>|</p>$','',conv(t))
+COND={'Atordoado':'ATORDOADO','Enredado':'ENREDADO','Engolfado':'ENGOLFADO','Cegos':'CEGOS','Paralisado':'PARALISADO','Enfraquecido':'ENFRAQUECIDO'}
+def ficha(k,fich,extra=''):
+    """Converte a lista do guia no formato de seções que o Bestiário e a ficha personalizada leem."""
+    S_={'hab':[],'Vulnerabilidades':[],'Combate':[],'Derrota':[]}
+    for m in re.finditer(r'^- \*\*(.+?)\*\*\s*(.+)$',FICH[fich],flags=re.M):
+        n,t=m.group(1).rstrip(':. '),m.group(2)
+        if '(só Shanda)' in n:
+            if k!='shanda': continue
+            n=n.replace(' (só Shanda)','')
+        if k=='craca' and n not in('Craca','Craca solta'): continue
+        t=inl(t)
+        for a,b in COND.items(): t=re.sub(r'\b'+a+r'\b',b,t)
+        if n.startswith('No que a vítima vira'): S_['hab'][-1]+='<table class="eem-bestiario"><tbody>'+''.join(f'<tr><td><strong>{a}</strong></td><td>{b.strip().capitalize()}</td></tr>' for a,b in re.findall(r'(\d) ([^,.]+)',t))+'</tbody></table>'
+        elif n in('Jeito',): S_['Combate'].append(f'<p>{t[0].upper()+t[1:]}</p>')
+        elif n=='Derrotado': S_['Derrota'].append(f'<p>{t[0].upper()+t[1:]}</p>')
+        elif n in('Fraqueza','Fraquezas','Focinho'): S_['Vulnerabilidades'].append(f'<p>{"<strong>Focinho.</strong> " if n=="Focinho" else ""}{t}</p>')
+        else: S_['hab'].append(f'<p><strong class="ability">{n}</strong> {t}</p>')
+    h=extra+'<h3>Habilidades</h3>'+''.join(S_['hab'])
+    for x in('Vulnerabilidades','Combate','Derrota'):
+        if S_[x]: h+=f'<h3>{x}</h3>'+''.join(S_[x])
+    return h
 def adv(k,name,slug,cls,lv,cor,at,de,bl,dr,ac,par,typ,keys,fich,size=1,own=False,link=False,extra=''):
     img=f'{M}/retratos/{slug}.webp' if own else f'{B}/art/{slug}.webp'; tok=f'{M}/tokens/{slug}.webp' if own else f'{B}/tokens/{slug}.webp'
-    actor(k,name,'adversary',Fadv,img,tok,{"actions":ac,"attack":at,"block":bl,"class":cls,"courage":{"max":cor,"value":cor},"defense":de,"description":extra+conv(FICH[fich]) ,"dread":'1'+dr,"dreadDie":dr,"dreadMod":0,"keywords":keys,"level":lv,"parley":str(par),"type":typ,"skills":{"mettle":CO[cls]}},size,-1,link,len(A)*10)
+    actor(k,name,'adversary',Fadv,img,tok,{"actions":ac,"attack":at,"block":bl,"class":cls,"courage":{"max":cor,"value":cor},"defense":de,"description":ficha(k,fich,extra),"dread":'1'+dr,"dreadDie":dr,"dreadMod":0,"keywords":keys,"level":lv,"parley":str(par),"type":typ,"skills":{"mettle":CO[cls]}},size,-1,link,len(A)*10)
 P=lambda t:f'<p>{t}</p>'
 adv('izzek','Izzek Metabatida','izzek','champion',3,20,1,-1,0,'d6',2,2,'creature',['Pequeno','Lacaios','Sortilegista'],'Izzek Metabatida, kobold',own=True,link=True,extra=P('<em>Gerente regional da Barriga S.A.</em>'))
 MR='Masmorreiros rivais: Shanda e os capangas'
@@ -116,7 +138,6 @@ def table(k,name,formula,res,desc=''):
     tid=gid('t',k)
     TB[k]={"_id":tid,"name":name,"img":"icons/svg/d20-grey.svg","description":desc,"formula":formula,"replacement":True,"displayRoll":True,"folder":FO['RollTable']['_id'],"sort":len(TB)*10,"ownership":{"default":0},"flags":{},"_stats":ST,
      "results":[{"_id":gid('tr',k,i),"type":"text","name":n,"description":d,"img":"icons/svg/d20-black.svg","weight":b-a+1,"range":[a,b],"drawn":False,"flags":{},"_stats":ST} for i,(a,b,n,d) in enumerate(res)]}
-inl=lambda t: re.sub(r'^<p>|</p>$','',conv(t))
 def nlist(txt):
     o=[]
     for m in re.finditer(r'^(\d+)\. (.+)$',txt,flags=re.M):
